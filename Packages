@@ -856,6 +856,22 @@ Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
 Name: AppLock
 
+Package: com.jumping.applock
+Architecture: iphoneos-arm64
+Version: 1.0.28
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: debs/com.jumping.applock_1.0.28_iphoneos-arm64.deb
+Size: 65656
+MD5sum: f6c63a8faf013aa8b3f4c748c5c40e22
+SHA1: 5b2d8fe4b2bf2654dbbede725341d55b45e90ed9
+SHA256: ac6d13006f8688129174b6d9064f20da122e430469276fe3010adda75bd5afaa
+SHA512: 401a1e0fa5ba1990c6964add279ac513ffddc9fc3031f70ae1abff7b1071563c378204c6d752d3b31edbfa57a57133488b5c20bf680ab406813ed1f13a69f83b
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
 Package: com.jumping.thermaldetect
 Architecture: iphoneos-arm64
 Version: 1.0.32-2
