@@ -840,6 +840,22 @@ Description: 支持录屏/截图套壳，水印以及区域截图、长截图、
 Name: SHELLX
 Author: iosdump
 
+Package: com.jumping.applock
+Architecture: iphoneos-arm64
+Version: 1.0.23
+Section: Tweaks
+Maintainer: Jumping <jumping@local>
+Depends: firmware (>= 15.0)
+Filename: debs/com.jumping.applock_1.0.23_iphoneos-arm64.deb
+Size: 33194
+MD5sum: d82978653ada9db2cb8d1be9ca169ae5
+SHA1: 2ad74c268de5c2748cdfe23c3cbcce1da6e87b9a
+SHA256: c0321eeb39ea8976df981cd81306507454bb962333ebf7837c538493e95cb206
+SHA512: eb9477e8341608d5cb25c0ce60215078999b924f7d2d5a94ca96b58aee385dc52643fc339903373426888bf599be389ca6199ed29be9ba09e73758c0fdd2e143
+Description: 轻量级应用锁插件！
+ 打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+Name: AppLock
+
 Package: com.jumping.thermaldetect
 Architecture: iphoneos-arm64
 Version: 1.0.32-2
