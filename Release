@@ -9,8 +9,8 @@ Description: 爱8源
 Support: https://jumping8.github.io/
 Icon: https://jumping8.github.io/CydiaIcon.png
 MD5Sum:
- 42e11ea4ae3ce091ba8b77007fa05dde  65327 Packages
- 53e8419929a927acbc979e9cf1198b4c  26646 Packages.gz
+ 31bc4b2a400dbd2eb5dc63db47fed111  66087 Packages
+ c96fb3e94f95b52117f74ff7cf728c9a  27030 Packages.gz
 SHA256:
- ec2f5382c282ab731a940f502ddba4c3df8b09233a9b65ab2d834e2c56fc08ec  65327 Packages
- f8b36921450af5f143847526618810879b6d8850849b8bc63d3e0d9546387875  26646 Packages.gz
+ ec0c93b171cc8a6023e30932d88d5027e06708d79f4297106706253a935e600b  66087 Packages
+ b3c7bb1f344a01da925286ed7fa2e6bdf41b5c15dcfdf71add20a6c487c471d1  27030 Packages.gz

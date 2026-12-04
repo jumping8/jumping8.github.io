@@ -924,6 +924,22 @@ Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
 
+Package: com.jumping.wxcallmute
+Architecture: iphoneos-arm64
+Version: 1.0.47
+Section: Tweaks
+Maintainer: jumping
+Depends: firmware (>= 14.0)
+Filename: debs/com.jumping.wxcallmute_1.0.47_iphoneos-arm64.deb
+Size: 110848
+MD5sum: 459637d7f1b435746a67d482e46716a7
+SHA1: 29eda2fc8ea41cccc6840f0948c9378373da6f01
+SHA256: 3295c97937894568ad556f1158a217b5cac68e0879263ee3bc2c338173f63bb3
+SHA512: 9b25aef4f8b3203d99bade766e29defa92450785f6f8418dfe53712388fb7da21b7f87d2df0f3745faee1e5528dc9a7538c06027aa17b09d3f2100720a857cb4
+Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
+Name: 微信通话助手
+Author: jumping
+
 Package: com.lessica.camover
 Architecture: iphoneos-arm64e
 Version: 0.0.1
