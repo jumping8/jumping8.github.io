@@ -1,7 +1,6 @@
 {
   "keep": [
-    "System",
-    "rootless插件"
+    "Tweaks"
   ],
   "other": "其它"
 }
