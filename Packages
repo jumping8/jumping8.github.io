@@ -1126,6 +1126,23 @@ Description: xina越狱守护进程
 Name: XinaBlackList
 Author: xina520 <3608063@qq.com>
 
+Package: com.xx.supervolume
+Architecture: iphoneos-arm64
+Version: 0.1.20
+Section: 其他插件备份
+Maintainer: xx
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.3.2)
+Filename: debs/com.xx.supervolume-0.1.20-rootless-arm64.deb
+Size: 113824
+MD5sum: 5beec72affd92fd0cf09faf4e9bfad48
+SHA1: 40b64dab44c85c85a6855859661bd4e238758c88
+SHA256: a0e33846c1e7fe0096ccba8340e1359aab16b8a150bf7645c636a339f12f7198
+SHA512: 660c63d775ecc80b2ca459ccfbafa979d9cd09a5c065db64aaef496248d7e234dcd87e20e657c9f3d7628b74e321105784f4a740588e44171d41d54d69de518c
+Description: Independent AVPlayer and AVAudioPlayer volume with optional playback mixing on iOS 16.0-17.3.1.
+Name: 多路音频控制
+Author: xx
+Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
+
 Package: im.mjh.doleo
 Architecture: iphoneos-arm64
 Version: 1.0.2
