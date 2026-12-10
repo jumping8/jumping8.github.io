@@ -16,6 +16,10 @@ fi
 if [ -f overrides.json ] && command -v python3 >/dev/null 2>&1; then
   python3 scripts/apply-overrides.py || echo "(override 应用跳过)"
 fi
+# 按作者归类：本源自创 / 其他插件备份
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/apply-sections.py || echo "(分类应用跳过)"
+fi
 # gzip 必须紧跟 Packages 生成之后，且要确保产物是最新的
 rm -f Packages.gz
 gzip -9 -c Packages > Packages.gz
