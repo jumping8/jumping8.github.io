@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{340, 190}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://jumping8.github.io/assets/banner.jpg",
+      "title": "爱8源",
+      "displayText": false,
+      "repoName": "爱8源"
+    }
+  ]
+}
