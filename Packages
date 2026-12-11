@@ -1,21 +1,72 @@
-Package: byg.iosios.net.autofaceunlock-rootless
+Package: com.charlieleung.liquidify
 Architecture: iphoneos-arm64
-Version: 1.1-7
+Version: 1.3.7-4+repair.4
 Section: 其他插件备份
-Maintainer: 搬运工
-Installed-Size: 452
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/自动面容解锁-Rootless_1.1-7_iphoneos-arm64.deb
-Size: 63604
-MD5sum: bc6893fe89444dcb29e75a03baf37500
-SHA1: 3421eef884fd5a20a72fc4fd92ddb01301a7a9f3
-SHA256: d1a3155cbcbdba4c423b13b00265c2b643da599c92d96f2bb3566e09f026c786
-SHA512: defe6bb51b6eff82ff28c2b7f0e7a1bcd74d21eb60902f3b3c14ec8812b076aad98f02da2c9e51c1d6a1e20b0380c6767f6f0ff5e1583c7ce2a01be489334424
-Description: 面容识别成功自动解锁无需滑动，原生函数更为节电，可设置锁屏收到通知时不自动解锁，锁屏正在播放音乐时不自动解锁，锁屏手电筒打开时不自动解锁，面容识别失败后自动重试，面容延时解锁，请勿和其他类似插件一同食用
-Name: 自动面容解锁-Rootless
-Author: Netskao
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
+Maintainer: 一刀
+Installed-Size: 40749
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/88液态玻璃插件_1.3.7-4_1.3.7-4_repair.4_iphoneos-arm64.deb
+Size: 10747508
+MD5sum: f1aba27c30468ea9647a9193f81934a1
+SHA1: 6376eb390419a2bc5934167333985e35f1a6247a
+SHA256: 4d15e97fee5f9c64ee539e7de6b8019b3cfbd45ba70e3c0e3f04ca0c4135f267
+SHA512: ecf18213fcc5837c41f5812ebfc1fa9e270884ad53ac87d346bf960c36aeabc8f14347eaee7d181e0941858f47a45bdb2edc9ea3b73de6f7058afd5a72dc058c
+Description: 液态玻璃
+Name: 88液态玻璃插件 1.3.7-4
+Author: 一刀
+
+Package: com.jumping.aemuloauto
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Section: 其他插件备份
+Maintainer: jumpinglds
+Depends: mobilesubstrate
+Filename: debs/AemuloAuto_0.2.0_iphoneos-arm64.deb
+Size: 22248
+MD5sum: 3d98ff401c24ba3902b6a5ba231b6771
+SHA1: 4ddf136d42972e5d404e758d4d42b70ef92add68
+SHA256: 3679109ee2d1e932cbeb62a1153414594d2c43c1a2cccfdf24f4e7fd64b79fba
+SHA512: c9c52a5d46c791114271e71961145697e5e2c5c4b76d3583aabbe9b68e6aefcc365e39795cd85a3494b74aa9b63ec816d1a71ced8ecc11f1d872509624510082
+Description: Aemulo 自动模拟（免手动操作 + 后台常驻）
+Tag: purpose::tweaks
+Name: AemuloAuto
+Author: jumpinglds
+
+Package: com.xuegao.automessage
+Architecture: iphoneos-arm64
+Version: 1.2-4
+Priority: optional
+Section: 其他插件备份
+Maintainer: Xuegao
+Installed-Size: 1024
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/AutoMessage_1.2-4_iphoneos-arm64.deb
+Size: 290100
+MD5sum: 3a322a052b5812290fc6cc3c26393375
+SHA1: 06d6538f4a1ed62b25449883bbf76522a9f2004a
+SHA256: ac08e73b348957d67d50ed37e559d0e80c45416be978ff73baf1f54be642bfe1
+SHA512: ec0b084231836df4133909bc13ff364c11e853896a0b6f25cb81733a34cd23e4aadc0b873a824be3ee57de30a4eaf82ff3dad6f139bcda9ce574fbfebf2436be
+Description: 抖音自动消息发送插件，支持每日自动发送消息
+Name: AutoMessage
+Author: Xuegao
+
+Package: com.hk.rootless.cc
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Section: 其他插件备份
+Maintainer: 妖刀
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration
+Filename: debs/CCLess_rootless_2.0.6_iphoneos-arm64.deb
+Size: 504112
+MD5sum: e28b658022ec5570282763648cb85a53
+SHA1: b0e9a0d607e3772a9e0d955f0ed37c45ccba2c06
+SHA256: e8463c92160ab0b53fa8cd39a2b741d0a338206698d1cbcda4388cbfb9764aa8
+SHA512: e5c56e4da7fc3eec36499011f39ff0284caa1f6353f6581cca92a623249331f147710cb8e297ca2bc8d86fa62153a42289d73b030c1dc991de261220ec47b69c
+Description: 超级控制中心模块集合！
+Name: CCLess++(rootless)
+Author: 妖刀
+SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ccless/js.json
 
 Package: byg.iosios.net.crane-rootless
 Architecture: iphoneos-arm64
@@ -38,172 +89,210 @@ Author: opa334
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
-Package: byg.iosios.net.raincall
+Package: com.nan.disablethermalmonitord
 Architecture: iphoneos-arm64
-Version: 2.6-2-14
+Version: 0.1.0
 Section: 其他插件备份
-Maintainer: 搬运工
-Installed-Size: 2224
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/通话录音_2.6-2-14_iphoneos-arm64.deb
-Size: 328336
-MD5sum: d402145eaec7e09fa354368c555d90d2
-SHA1: 444fd952a4654f24aad8a0e958a8eacd0b0bb1d9
-SHA256: 3e48342564c49473bc4fe43ca120e424fb27dec2f134ce52ed291316cfd983bd
-SHA512: 685f089d49c9a2a4edbd59e0f1abb9bbb8178044ab304d79095796c44ce6c61b800fec05e270c753ecc3f6745901626084036504e16830362d388d4b1e266e1b
-Description: Rain开发的通话录音插件 - 支持蜂窝通话和 VoIP 通话录音，通过ATAudioTap 实现通话录音，支持微信/QQ/钉钉/Telegram/Line/FaceTime VoIP 通话录音，支持自动录音、混音合并、AI 分析、通话字幕、关键词高亮、双语字幕、日历集成、自动分类、质量监控、通话后复盘、通话时光机。还能自行添加想要录音的APP，真是一款免费又好用的插件，感谢作者无私开发，兄弟们冲冲冲！搬运工源，永久免费，持续更新！
-Name: 通话录音
-Author: Rain
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
+Maintainer: zhaonan
+Depends: plutil
+Filename: debs/Disable_Thermalmonitord_0.1.0_iphoneos-arm64.deb
+Size: 1228
+MD5sum: 352e3ad234ef47b37cccbece0787b7f2
+SHA1: a461c5e56ae6230d5acd4f947c58fa57f8c753c8
+SHA256: dc029f0ffa6a68b94381ceccb911368b45c15527d15fc6b3b340def129e62d3a
+SHA512: af793301d0a5410b0b9b44ccc9d1ea3eed237d8041738f256cadb9d159890117db91cf53e286d5dde18968874e71bbaf7e7cc9643feb556a0c12ccb8943ebc89
+Description: 关闭 thermalmonitord，可能防温控，低电量降频应该失效
+Name: Disable Thermalmonitord
+Author: zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disablethermalmonitord/js.json
+Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
 
-Package: byg.iosios.net.removewidgetbg
+Package: com.nan.disableupdates
 Architecture: iphoneos-arm64
-Version: 1.7
+Version: 0.1.1
 Section: 其他插件备份
-Maintainer: 搬运工
-Installed-Size: 436
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist
-Filename: debs/移除小组件背景-Rootless_1.7_iphoneos-arm64.deb
-Size: 29904
-MD5sum: bea0bd267ef1733a56972f10b96ae82e
-SHA1: 65b2d9dfe8bbe1ab78a070960b7de7ef15b932db
-SHA256: 20bd31df38ff69e9648c8b2ae72ca39e7c1599bd8a1617e40f047610a6a63d81
-SHA512: 97d00edaf5621f067eb16ebe98708fffd4f85af30c4a9f2530a6caa087f060fa553142724a848a4c22c05e2c0854dc2c539a37e4b4d56900e7bbfb77e5e4275b
-Description: 已适配系统自带小组件和 Top Widgets⁺ 小组件，移除小组件背景，让桌面更干净。一款很不错的小插件，喜欢折腾的用户可以下载试试！
-Name: 移除小组件背景-Rootless
-Author: Lessica
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
+Maintainer: zhaonan
+Pre-Depends: file-cmds
+Filename: debs/Disable_Updates_0.1.1_iphoneos-arm64.deb
+Size: 1124
+MD5sum: 3ef02994d44cd6b9c16527ca00e35fe5
+SHA1: 27da117d5df37787ed2126271ecee93f69ab03c0
+SHA256: 88dab19f5503a4e806350555f4dc79d9f6685053313a67dce0f20e4f5ec51072
+SHA512: 48a0c41d5a013a1ed19851adf4f8c629f4bef2aacbb4185485b763694732e9b68b3e13533585f9d8d0bc601352daa1ce9a37a580b3f5cc0a200011f746ec6dfd
+Description: 通过锁定 /var/MobileSoftwareUpdate/MobileAsset/AssetsV2 来阻止系统更新
+Name: Disable Updates
+Author: zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disableupdates/js.json
+Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
 
-Package: byg.iosios.net.settingsrevamp
+Package: com.dynamicx.tweak
 Architecture: iphoneos-arm64
-Version: 3.0.1-1
+Version: 1.4.8
 Section: 其他插件备份
-Maintainer: 搬运工
-Installed-Size: 888
-Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
-Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, preferenceloader.rootless.tops, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, preferenceloader.rootless.top, com.hk.settingsrevamp.cn.rl
-Filename: debs/SettingsRevamp-设置归类_3.0.1-1_iphoneos-arm64.deb
-Size: 355724
-MD5sum: 456c0dfed18d00bc355c45eea0554d20
-SHA1: 23b182ddabc69be068cfebaef81d9f61934dd6a9
-SHA256: 160759ae63fcd47529ca49c5ab5b38df29309ec1cae3519f7b8c48b839adf016
-SHA512: 3b41157011e35f9f2e7abad57f364dfbf5b72cf3f122f7f824f23cb41bf00e50239e8a9e26a15e0bf550b2972422e6705868a797a1c927f60b441c3eeaee44ce
-Description: Customize the ios settings page插件设置归类，一款将插件归类，美化系统设置的插件，已最新汉化，无需汉化包！可以更换设置背景图片，把插件归纳到一起！具体可以观看插件介绍，非常的nice！后续有更新，等搬运工源第一时间更新！2.1.1旧版本搬运工源群文件里有！
-Name: SettingsRevamp-设置归类
-Author: SOPPPra
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
-
-Package: byg.iosios.net.sneakyca.rootless
-Architecture: iphoneos-arm64
-Version: 2.2.5
-Section: 其他插件备份
-Maintainer: 搬运工
-Installed-Size: 560
+Maintainer: 半生年华
+Installed-Size: 1628
 Depends: mobilesubstrate, preferenceloader
-Conflicts: byg.iosios.net.sneakycam
-Filename: debs/SneakyCam_隐私相机-Rootless_2.2.5_iphoneos-arm64.deb
-Size: 105812
-MD5sum: 1c0bf8c35c5a460aaf146e0eb97a0911
-SHA1: e45f46068a8ba8221b2a6d5a85fbd499dd751cb3
-SHA256: ade232eb5c26c4f1341a86fc933897a7bb100de6b4963a13f9e2386b736b9ca5
-SHA512: 25f91c9026051a83c996404ebc1ad4bef357384b436e788fba4e45a4d5e1d7bc9831ab6850c18b86a3309355968ede237d9ed7d41e18ac51aecc25b7ed1bd7cb
-Description: 本插件去掉了legacy64依赖，但可能会造成安全模式，有问题请用源里的另一款！SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。Smile 滫威锋网友提供，SneakyCam去除兼容层，直接安装插件本体。使用基板作者的Allemand (OldABI v2) 修改。
-Name: SneakyCam 隐私相机-Rootless
-Author: Spark
-Sponsor: 搬运工
-Icon: https://chinesebuilding.club/pic/cydia.png
+Filename: debs/DynamicX_1.4.8_iphoneos-arm64.deb
+Size: 185212
+MD5sum: 9e2bd7736152544e915ae867a591b6fc
+SHA1: 815ff64c7df93e31d14f972d0c6c552d165bc119
+SHA256: fed4fbf53c1f74a0799332115e00ab69183c9b0087e047e6cb9783f3cba68b99
+SHA512: b01b9c6d9419075ad007a269ccab76aa62e1d6e375121214512da1bb2bda5b7a05367cf50d31c7b9351fcb9bc57551bd543bd820ad3a46959b74617ca5385647
+Description: 万物皆上岛
+Name: DynamicX
+Author: 半生年华
+Icon: https://abc07968695-a11y.github.io/Sileo/DynamicX.png
 
-Package: cn.llld.sjsp
+Package: com.lclrc.exacttime
+Architecture: iphoneos-arm64
+Version: 2.0.4
+Section: 其他插件备份
+Maintainer: SquidForce
+Installed-Size: 1284
+Depends: mobilesubstrate
+Conflicts: com.gilshahar7.exacttimemail, com.gilshahar7.exacttimephone, com.gilshahar7.exacttimemessages
+Filename: debs/ExactTime_-_给个准确时间，OK？_2.0.4_iphoneos-arm64.deb
+Size: 99684
+MD5sum: 77d79dd1108ac7109a1f9d346a68ac1c
+SHA1: 48d2997698a692a1ccf0a45483d5ae4481052a60
+SHA256: 5545bca7994ab7267d036a4bac8b505cd39b29d805cfdde1c48f85ab39f57394
+SHA512: d8c0310ce0f50bea72d6604f54997d402348a9b4c0ba941c258d6b5b085a8bdf46735944f1ae1d2d6eceeb57954a7f99633569ba933f5e22134b999d7129247b
+Description: 在通知、信息、电话、邮箱中显示准确时间，闹钟中显示剩余时间。Shows the exact time of notifications, messages, calls and emails, and show remain time of alarms.
+Name: ExactTime - 给个准确时间，OK？
+Author: gilshahar7, SquidForce
+Icon: file:///var/jb/Library/PreferenceBundles/ExactTimeprefs.bundle/ExactTime@3x.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.exacttime/depiction.json
+
+Package: com.netskao.flexlist
+Architecture: iphoneos-arm64
+Version: 1.4-2
+Section: 其他插件备份
+Maintainer: Nets
+Installed-Size: 5020
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/FLEXList_1.4-2_iphoneos-arm64.deb
+Size: 1322272
+MD5sum: f34cb5ca354c30a0b97f5c40f0d5ceca
+SHA1: 32e48a2bb08c90968035afa33ad095fe126351c7
+SHA256: 003415695a15b458fb15a1d1007ad2ce5d03fdc2e2f7383831851b304593b466
+SHA512: 6f9e5949de06673e0b108a7e4511c6f574c48774ad69217023caa3230312750e02236897be6440e8de261278ddc6c4e40bb3cc806bd9c0921942a9496464403a
+Description: FLEXList is a wrapper tool for FLEX Tool
+Name: FLEXList
+Author: Netskao
+
+Package: com.netskao.filzacrack
+Architecture: iphoneos-arm64
+Version: 1.1-9
+Section: 其他插件备份
+Maintainer: Nets
+Installed-Size: 120
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/Filza_Crack_1.1-9_iphoneos-arm64.deb
+Size: 28688
+MD5sum: 3b89e527013bd37ddc15f02a7de80f20
+SHA1: 1545dafe4597a70920258db2a90caad7b6893f2f
+SHA256: 0d05e35edee2ce19b472a7a47805098219e04ce251ac296d70898592112eaf11
+SHA512: a68641bcf432a2acb67528c1ac1a1313b2e6aedfa663fe7784202c31684c34aec69608c78c04f558cd0ca325a1fdb9bc72763b3eb8f96d14f2f1cfe680b7874d
+Description: Filza Crack
+SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.filzacrack
+Name: Filza Crack
+Author: Netskao
+
+Package: Flex3beta
+Architecture: iphoneos-arm64
+Version: 1:3~Beta92
+Section: 其他插件备份
+Maintainer: John Coates
+Depends: mobilesubstrate, firmware (>=12.2) | org.swift.libswift (>=5.0), firmware (>= 9.0)
+Conflicts: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, Flex3ToolsOnly
+Replaces: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, Flex3ToolsOnly
+Filename: debs/Flex3beta_1_3_Beta92_iphoneos-arm64.deb
+Size: 9650236
+MD5sum: 7bfc71350b6ca07cb7d10262527b49b5
+SHA1: 100ac07eadd2a4fd4adf63a606aab2cfce314ca5
+SHA256: 73c90c9fb64ba9fbadc22b6b7fa823ea6055a04195f882ae5a4c8c8c2f73242c
+SHA512: 27732d58a7f0287d05a86486381e412003370aa94aad0cf63297ad50ad3e2cc5ca59ce60f9e342466b83b82ae7695a586af3ccd5fa85bfc2c2762354e4c85786
+Description: 开发您自己的调整并在Flex社区云上共享。
+Name: Flex 3 Beta92
+Recommended: com.rpetrich.rocketbootstrap
+Author: John Coates
+
+Package: com.axs.floating-view
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Section: 其他插件备份
+Maintainer: Axs
+Installed-Size: 2700
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/Fv分屏破解版_1.6.0-6_iphoneos-arm64.deb
+Size: 652264
+MD5sum: c5542fff67b25856a2671de91dfbb90b
+SHA1: aaa229d869c6007c4b7e8cec6cbe509ac9cad453
+SHA256: 355189d3d2019f067dc8903af9e672662ff6b3aab71924b9fd0665160bb0cc24
+SHA512: f61d200b19d26d6e220adae234fd510705414ebe606337d20cb10c5f32e75518c5b1d2859610d169c297735fde7a31bc996fc9ea932d71f59406e221b1969953
+Description: 温馨提示:
+  * 1、仅供个人备份与学习研究使用。
+  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
+  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
+  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
+  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
+Name: Fv分屏破解版
+Author: be-huge
+Icon: https://axs66.github.io/pro/icon/svp.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
+
+Package: jp.uzra.getdown
 Architecture: iphoneos-arm64
 Version: 1.0
 Section: 其他插件备份
-Maintainer: 来了老弟
+Maintainer: uz.ra
+Installed-Size: 168
 Depends: mobilesubstrate
-Filename: debs/双击锁屏-rootless_1.0_iphoneos-arm64.deb
-Size: 8504
-MD5sum: a6e020d2131e5fcc922117bc006c08f3
-SHA1: e1576e6e56ceda5dea8f89008c4f0f3a4b21f965
-SHA256: a4ec85b6a57fc53dfc299f662033952d47a7c877605a8e2914467f3ec2ce2a7d
-SHA512: 0a2f7b7676958999f9d712d5d15c6bf08febf32739a99e3f754f14b545649442b68fb081266b2622a62e7d7e6029c8b36ae0acaa82daf1767e5b5c8081887c91
-Description: Double-click the home screen to lock the device双击锁屏-rootless
-Name: 双击锁屏-rootless
-Author: 来了老弟
+Filename: debs/GetDown-1.0-iphoneos-arm64.deb
+Size: 3498
+MD5sum: 93add95e814813e450e44c8169e92025
+SHA1: df51e2f0c8ed3e0cdebb88f512666ec6c5df431a
+SHA256: 060b6bde71b98212fc4d4395b14db649cac22893227cbf0717cce32f73867186
+SHA512: e5f8269eab528548888e05189369609645704a56ede321eb37dbc163e19f271b4e6adc55476770e7e56e4600d58353783d73a2b17a59d718533a9827e6560bd8
+Description: Lock the device when placed face down
+Name: GetDown
+Author: uz.ra
 
-Package: cn.llld.snapshottool
-Architecture: iphoneos-arm64e
-Version: 4.2-2+debug
-Section: 其他插件备份
-Maintainer: 来了老弟
-Installed-Size: 1644
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/cn.llld.snapshottool_4.2-2_debug_iphoneos-arm64e.deb
-Size: 516568
-MD5sum: b6533244d44fe302bf4ff0611e4e51e6
-SHA1: c8ea2f4844e4603856e2e3d78b3b20d1f2a938e1
-SHA256: 8a570da2e1f7263e46b22a30fa732ef09969a290290bf2246d34f6cfe243976c
-SHA512: d315128d58c25f2c40c3bbf27b89aa1c0406308a318c3bfd9ce314fe2342cd034f27ec6cedabfde5bf63dc86f199e040279827268399119468c5fc0d0552881d
-Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。***(商店应用有百万千万级，非100%应用或场景支持，不可能挨个应用测试)***
-Name: STTool
-Author: 来了老弟
-icon: https://huayuarc.github.io/icon/SnapshotTool.png
-SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
-
-Package: com.82flex.noredirect
+Package: com.nan.givemedeb
 Architecture: iphoneos-arm64
-Version: 2.10
+Version: 0.3.1
 Section: 其他插件备份
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 580
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.libsandy
-Filename: debs/禁字决_2.10_iphoneos-arm64.deb
-Size: 55680
-MD5sum: ff0ce818a16d90a5aeb205bc1acc5c10
-SHA1: fcbd240604a34a538be98a74cd40914bf537d3b5
-SHA256: 6bac1882a282796c3adcb6fad03ea4b8c0d551f6cbc6d59222bcfb2ecbf904ea
-SHA512: 3ab7eaa2de93174bf52474b1ca8733700ecdcbb14e1b9fa8d9d127be52cb6a8de85645579e041d72b60e59fdbc3fa4aa5c4ddc5817e1c8567760bcc9814f6e31
-Description: 停止指定的应用程序重定向到App Store、Safari或其他应用程序。应用跳转行为监管
-Name: 禁字决
-Author: Lessica <82flex@gmail.com>
-Icon: https://qi-ting-zhang.github.io/sileo/images/icon/jzj.png
-Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/jzj.json
+Maintainer: zhaonan
+Depends: coreutils, sed, gawk
+Filename: debs/Give_me_deb_0.3.1_iphoneos-arm64.deb
+Size: 2232
+MD5sum: 7f1089f593a91f836cb67db047aca422
+SHA1: 9afc30a23b6ab1c1adb14c86d26a489235b03972
+SHA256: c2ae0bbce2bdbab6bd93080e9337cbe885ec964fb1072b1426ce24062b976ade
+SHA512: 01d9b738b9e64be6164836d1bb15e6781c234a36d8f1bf16f54fc275a85571cce2c528519619df0b2d9e2a72b600740b4d33ef4227546a3336f515bee1c540a9
+Description: 尝试保存 apt 缓存目录下所有 deb
+Name: Give me deb
+Author: zhaonan <invalidunit@icloud.com>
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.givemedeb/js.json
+Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
 
-Package: com.82flex.wtvrbglauncher
+Package: com.lclrc.hammerit
 Architecture: iphoneos-arm64
-Version: 0.0.3
+Version: 1.7.1
 Section: 其他插件备份
-Maintainer: Lessica
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WTVRBGLauncher_rootless_0.0.3_iphoneos-arm64.deb
-Size: 5944
-MD5sum: 93d07bbdc75e49728ef05149cd3c4c90
-SHA1: a6496db70ff3ba4ca970603a4fce98ce41392dfa
-SHA256: 52dbc6e1616f49b19b0441a8685de881294e7d3925232f2abe6ef80b9e33efc3
-SHA512: c3aae9b280debcf70fe34e4687f567c1709d523561d6415587145ca1f6e0017714c3da4a61ad8321cae4bc123bda602dcef6187f25fdb8f56a9892a84317b14a
-Description: App内调用输入法的“语音转文字”功能时，免去跳转的过程；支持微信输入法，百度输入法，讯飞输入法，搜狗输入法。无开关，安装即可生效。
-Name: WTVRBGLauncher(rootless)
-Author: Lessica
-
-Package: com.aa22qq.axiskey
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: 其他插件备份
-Maintainer: aa22qq
-Installed-Size: 388
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.aa22qq.axiskey_1.0.0_iphoneos-arm64.deb
-Size: 26392
-MD5sum: 274a7be9176932006b22b748d327217a
-SHA1: 520d5f226f7759542bc7350d77d3935df21fa8f5
-SHA256: 2cc1bcc89991e3269c2485bac59e244bff3dceacda534ce4c3b35cc8c0950f9a
-SHA512: 825b3302f2ccf3c0e56fcd1e786107e73165676ed3f61ddfc054f99ee4d77d112fa5245ffe4a028e3f6fecc50e22b5bdf0bf75a304f3cec47c4d010010670970
-Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
-Name: AxisKey 多维轴向按键
-Author: aa22qq
-icon: https://huayuarc.github.io/icon/axiskey.png
+Maintainer: lclrc(SquidForce)
+Installed-Size: 3808
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
+Filename: debs/Hammer_It_1.7.1_iphoneos-arm64.deb
+Size: 978728
+MD5sum: 25bd62b11049cdaeafead7e93f91d390
+SHA1: 01675a8527d0fd7bea01e3a26841a08ab95de4d0
+SHA256: 6c9bf06534e5cf83ce391cf701c7f944b47613ac88c92f6dc17b98a1f672de0c
+SHA512: 4075d302861bfcec0846f639316a82655d0b66ee7133de95cc29da7dce086b40f2b06a1b4935c9ab19fd3c70a48eff55a0a7e18e4eb3cb1bf6d93b4c7e2342e8
+Description: Control your text or translate as you wish.
+Name: Hammer It
+Author: lclrc(SquidForce)
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 
 Package: com.aa22qq.lockeventringer
 Architecture: iphoneos-arm64
@@ -232,53 +321,117 @@ Name: LockEventRinger
 Author: aa22qq
 icon: https://huayuarc.github.io/icon/lockeventringer.jpg
 
-Package: com.aa22qq.lockeventringer
-Architecture: iphoneos-arm64e
-Version: 15.0.0
-Section: 其他插件备份
-Maintainer: aa22qq
-Installed-Size: 688
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: debs/com.aa22qq.lockeventringer_15.0.0_iphoneos-arm64e.deb
-Size: 41608
-MD5sum: 30c3b208a6496b45b695fb9eaa0703ce
-SHA1: ecc4bba9736143692a19cad5d7255c70fd2675f3
-SHA256: cd4a1c46ac65374c52874f6ed63ebc04dfa42ce129a216994db6dc9f3dbc5974
-SHA512: de2a29cc113e30435dc3dca0f67346e6bff8bae415e9ec55d9993d20e4c1185d4275be4e9780bc86c6c92af0c449a70d30776311c4c05dd52756945d38f17241
-Description: 自动控制 iPhone 响铃静音状态，支持命令行静音控制与设置启动停止开关，控制中心开关,灵动岛/HUD 弹窗的自定义隐藏开关，添加锁屏时振动开关，添加铃声音量跟媒体音量控制。
-  系统兼容:
-   - 支持 iOS 15.0 至 iOS 17.x 
-  功能一 (LockEventRinger):
-   - 锁屏时自动开启响铃，解锁时自动恢复静音；内置状态校验逻辑，完美规避下拉通知中心。
-  功能二 (RingerManagerControl):
-   - 支持配合 Powercuts / RemoteCompanion / notifyutil 等控制静音状态与灵动岛 HUD 响应。
-   - 开启静音: notifyutil -p com.ringer.control.mute
-   - 关闭静音: notifyutil -p com.ringer.control.unmute
-   - 状态切换: notifyutil -p com.ringer.control.toggle
-Name: LockEventRinger 静音控制
-Author: aa22qq
-icon: https://huayuarc.github.io/icon/lockeventringer.jpg
-
-Package: com.anthopak.powercuts-rootless
+Package: com.nahtedetihw.loopvideos-rootless
 Architecture: iphoneos-arm64
-Version: 1.2.2
+Version: 1.0
 Section: 其他插件备份
-Maintainer: AnthoPak <anthopakdev@gmail.com>
-Depends: firmware (>=14.0), mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: debs/Powercuts_Rootless_-1.2.2-iphoneos-arm64.deb
-Size: 318886
-MD5sum: 039d8d8387b59e289199bf88897b7a90
-SHA1: 8d9f253b3a2a5195bd08fe7bfa486fba6e6d89a1
-SHA256: c0d1ef28d18c4bf2c130e00fb0aa38d11e765a863df5d59e4f73fedc5650233c
-SHA512: 15383c447e76a46790333f1d173262f6fabf3f35e1070cbe127e9670abe0ff19df631c9d868afd0654db1a1df5afd1ea687a8d8f39ac2b5b6199c98507264ac4
-Homepage: https://repo.anthopak.dev
-Description: A library and additions to supercharge Shortcuts!
-Name: Powercuts (Rootless)
-Depiction: https://repo.anthopak.dev/depiction/web/com.anthopak.powercuts-rootless.php
-SileoDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.powercuts-rootless.json
-ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.powercuts-rootless.json
-Icon: https://repo.anthopak.dev/assets/com.anthopak.powercuts-rootless/icon.png
-Author: AnthoPak <anthopakdev@gmail.com>
+Maintainer: ETHN <ethanwhited2208@gmail.com>
+Filename: debs/LoopVideos-Rootless_1.0_iphoneos-arm64.deb
+Size: 3116
+MD5sum: 11edeb60ec4edf80cda9969866ad32be
+SHA1: 77e7839220572638e570f79bc858aa62c9913461
+SHA256: b9cc5f83951bcef8b9c8adbd0f8515a32ad3ea418559c6b9f1c2793262e90435
+SHA512: f04b990a4e5a3c0cbf44e66c182164c8d9b330481152188445bdbcd20e2c3df723b4eebd6e67ad979399056bcd6bb017b756e2e5e49fec0ae36abadca552511c
+Homepage: https://nahtedetihw.github.io
+Description: Loop videos in Photos app!
+Tag: role::enduser
+Name: LoopVideos-Rootless
+Depiction: https://nahtedetihw.github.io/depiction/web/com.nahtedetihw.loopvideos-rootless.html
+SileoDepiction: https://nahtedetihw.github.io/depiction/native/com.nahtedetihw.loopvideos-rootless.json
+ModernDepiction: https://nahtedetihw.github.io/depiction/native/com.nahtedetihw.loopvideos-rootless.json
+Icon: https://nahtedetihw.github.io/assets/com.nahtedetihw.loopvideos-rootless/icon.png
+Tags: compatible_min::ios14.0, compatible_max::ios16.7.1
+Author: ETHN <ethanwhited2208@gmail.com>
+SomeOtherEntryToControl: True
+
+Package: com.iosdump.memorycontrol
+Architecture: iphoneos-arm64
+Version: 1.3
+Section: 其他插件备份
+Maintainer: iosdump
+Installed-Size: 780
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/MemoryControlX_1.3_iphoneos-arm64.deb
+Size: 91796
+MD5sum: dece97dc045a8ebf678f0a936a3be267
+SHA1: 65c9900ef895aea5e7c27595035bbb3a80cf3669
+SHA256: f5cc68e2cea4e4afc6cb156f139106fcc7cd57f6559f2fdc54c13f39102bc050
+SHA512: cf7bbfdfad8f75742e19aa0311347d7d84917d76bce8f72e656bfa9e70d44b7e0b17b615a0cb2b2cc2d66f781e17c3fe422f62deda35a0ee2e7c591e3d0caeee
+Description: iOS 14-17 进程内存与优先级调整
+Name: MemoryControlX
+Author: iosdump
+
+Package: com.brend0n.nopassafterrespringsafe
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Section: 其他插件备份
+Maintainer: Brend0n <brendonjkding@126.com>
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/NoPassAfterRespring_Safe_0.0.3_iphoneos-arm64.deb
+Size: 3464
+MD5sum: 0102a6497bb104f153e862e6c5020e6e
+SHA1: dd46a4463147d8b30784f71a4d2fea954e7ca793
+SHA256: 5bf9a0798c41921185fdf4bcc56b001e78261f21061b8b5dfe1181d075f7bd65
+SHA512: b22880b1c84552d892bb636edcdf51c4bd49b433f5dd595b61799988abdbe3ae65f4902afc7d3a4f03e0875e8abd1946512e154d19eeca79587667437f5c4f6f
+Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
+Name: NoPassAfterRespring (Safe)
+Author: Brend0n <brendonjkding@126.com>
+
+Package: com.nahtedetihw.nowidgetlabels.lans233
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 其他插件备份
+Maintainer: ETHN <ethanwhited2208@gmail.com>
+Filename: debs/NoWidgetLabels隐藏小组件标题_1.0_iphoneos-arm64.deb
+Size: 3656
+MD5sum: a389169b589ef84e2f147effb6a0772e
+SHA1: 8588d6245bfeabf85f23137b3dea8d43e995dfba
+SHA256: 3cb887468a3f1c84fcc441976b4c8bd309f052a5162f7daf717c54d8d3f92ec5
+SHA512: 84aacaffeaa27f7b32d518689f9b0c668846163b41905ebb860acfc06a5c10949d4065e484ed87aeb5a3cf33f7ad7ff92b74dd4f711b22f5b074fd52746d4a26
+Description: 能够隐藏小组件的标题，仅支持14至16.2版本
+Tag: role::enduser
+Name: NoWidgetLabels隐藏小组件标题
+Icon: https://nahtedetihw.github.io/assets/com.nahtedetihw.nowidgetlabels-rootless/icon.png
+Tags: compatible_min::ios14.0, compatible_max::ios16.2
+Author: ETHN <ethanwhited2208@gmail.com>
+SomeOtherEntryToControl: True
+
+Package: com.axs.notificationfilter
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: 其他插件备份
+Maintainer: Tune
+Installed-Size: 908
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/Notification_Filter消息过滤_1.0.1_iphoneos-arm64.deb
+Size: 216288
+MD5sum: 124a538b36015ca01432e6823c381b0f
+SHA1: fdb9e06cba57861d41cddab7b3b6969a7594b5c8
+SHA256: 1b009bade229cd6f057199c4e1f8743f52a3347b4b805130dc757376348aaff3
+SHA512: c745450011bc597ed3d94882848658c22042d8ebafad7f9a66dd7989c4cb8a396c515933d51312079c7d4f474ca2a236fd93a1215c1f4a040de90bc997c86f19
+Description: 为越狱的iOS提供强大的通知过滤功能
+Name: Notification Filter消息过滤
+Author: Tune
+Icon: https://axs66.github.io/pro/icon/notificationfilter.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/notificationfilter/js.json
+
+Package: com.huayuarc.oknaozhongcrack.rootless
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: 其他插件备份
+Maintainer: Huayuarc
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/OK闹钟_Crack-Rootless_0.0.1_iphoneos-arm64.deb
+Size: 2992
+MD5sum: ae89de84b9de878f7f6e87693b871be2
+SHA1: 67419e1f5e6bfaba8c792d8836e21a7d275df757
+SHA256: 4571ec3bba88ee8006d87d5c84be3af996cc1c30798398b3a584bc1abdf0c2f0
+SHA512: 1ece1649fb94d6c7d428ff4cf475c74144ccfb1bbb7222f8726e7eb1f0379811b499cac18ad21bf41d7b4427891a896e4c22b9f7f88126fc07da0f3b45bb0229
+Description: 解锁vip，节假日轮班纪念日排班补班报时智能语音提醒倒班大小周指定日期法定工作日等超多功能。
+Name: OK闹钟 Crack-Rootless
+Author: Huayuarc
 
 Package: com.anthopak.powercutsactionspack-rootless
 Architecture: iphoneos-arm64
@@ -322,6 +475,111 @@ ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.powercu
 Icon: https://repo.anthopak.dev/assets/com.anthopak.powercutsactionspack-rootless/icon.png
 Author: AnthoPak <anthopakdev@gmail.com>
 
+Package: com.anthopak.powercuts-rootless
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Section: 其他插件备份
+Maintainer: AnthoPak <anthopakdev@gmail.com>
+Depends: firmware (>=14.0), mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/Powercuts_Rootless_-1.2.2-iphoneos-arm64.deb
+Size: 318886
+MD5sum: 039d8d8387b59e289199bf88897b7a90
+SHA1: 8d9f253b3a2a5195bd08fe7bfa486fba6e6d89a1
+SHA256: c0d1ef28d18c4bf2c130e00fb0aa38d11e765a863df5d59e4f73fedc5650233c
+SHA512: 15383c447e76a46790333f1d173262f6fabf3f35e1070cbe127e9670abe0ff19df631c9d868afd0654db1a1df5afd1ea687a8d8f39ac2b5b6199c98507264ac4
+Homepage: https://repo.anthopak.dev
+Description: A library and additions to supercharge Shortcuts!
+Name: Powercuts (Rootless)
+Depiction: https://repo.anthopak.dev/depiction/web/com.anthopak.powercuts-rootless.php
+SileoDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.powercuts-rootless.json
+ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.powercuts-rootless.json
+Icon: https://repo.anthopak.dev/assets/com.anthopak.powercuts-rootless/icon.png
+Author: AnthoPak <anthopakdev@gmail.com>
+
+Package: com.ps.recordpause
+Architecture: iphoneos-arm64
+Version: 2.0.7
+Section: 其他插件备份
+Maintainer: PoomSmart
+Installed-Size: 216
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Filename: debs/RecordPause-2.0.7-iphoneos-arm64.deb
+Size: 11786
+MD5sum: 3968671729a8d2aaf53fcabbeb90f348
+SHA1: 611f532fd0420147ad2880b8ccd8d5534baa92aa
+SHA256: 6f6caa54f78d06b629c9b807b0f95a5bbe2100350a55848895de931f10a07ecb
+SHA512: 21c1535f41e3620cc32d60d4a7ce87c6b6b3aa7eee4fc6bc473c19b96e5635360f2bdab47768e1767278a6bf3a43aae5d97013cd9b27a8162adc173342c82058
+Description: Pauses/resumes video recording in iOS Camera app.
+Name: RecordPause
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+
+Package: com.ps.recordpause
+Architecture: iphoneos-arm64
+Version: 2.0.7
+Section: 其他插件备份
+Maintainer: PoomSmart
+Installed-Size: 216
+Provides: org.thebigboss.recordpause, com.spicat.recordpause
+Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
+Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
+Replaces: org.thebigboss.recordpause, com.spicat.recordpause
+Filename: debs/RecordPause_2.0.7_iphoneos-arm64.deb
+Size: 11888
+MD5sum: 02364e0e7793361fc68b1886152bfff4
+SHA1: dbfe0ad114c2720d2da438e9b227f3942012aad4
+SHA256: d42f2bfa00317c71c0ef675eaaa7fa3e7d5d0f3fc1a8dc3a5afa718a34cd4e4e
+SHA512: 9d052f8bfd23117d4fbd0292cbade698e1a79e8753e41c3abae340d18fef853a25e3d23b858d788cc9c8dacc9c61b32af321ddd0d3c33d09fa81cbde1b013cfe
+Description: Pauses/resumes video recording in iOS Camera app.
+Name: RecordPause
+Author: PoomSmart
+Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
+
+Package: byg.iosios.net.settingsrevamp
+Architecture: iphoneos-arm64
+Version: 3.0.1-1
+Section: 其他插件备份
+Maintainer: 搬运工
+Installed-Size: 888
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, preferenceloader.rootless.tops, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, preferenceloader.rootless.top, com.hk.settingsrevamp.cn.rl
+Filename: debs/SettingsRevamp-设置归类_3.0.1-1_iphoneos-arm64.deb
+Size: 355724
+MD5sum: 456c0dfed18d00bc355c45eea0554d20
+SHA1: 23b182ddabc69be068cfebaef81d9f61934dd6a9
+SHA256: 160759ae63fcd47529ca49c5ab5b38df29309ec1cae3519f7b8c48b839adf016
+SHA512: 3b41157011e35f9f2e7abad57f364dfbf5b72cf3f122f7f824f23cb41bf00e50239e8a9e26a15e0bf550b2972422e6705868a797a1c927f60b441c3eeaee44ce
+Description: Customize the ios settings page插件设置归类，一款将插件归类，美化系统设置的插件，已最新汉化，无需汉化包！可以更换设置背景图片，把插件归纳到一起！具体可以观看插件介绍，非常的nice！后续有更新，等搬运工源第一时间更新！2.1.1旧版本搬运工源群文件里有！
+Name: SettingsRevamp-设置归类
+Author: SOPPPra
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: byg.iosios.net.sneakyca.rootless
+Architecture: iphoneos-arm64
+Version: 2.2.5
+Section: 其他插件备份
+Maintainer: 搬运工
+Installed-Size: 560
+Depends: mobilesubstrate, preferenceloader
+Conflicts: byg.iosios.net.sneakycam
+Filename: debs/SneakyCam_隐私相机-Rootless_2.2.5_iphoneos-arm64.deb
+Size: 105812
+MD5sum: 1c0bf8c35c5a460aaf146e0eb97a0911
+SHA1: e45f46068a8ba8221b2a6d5a85fbd499dd751cb3
+SHA256: ade232eb5c26c4f1341a86fc933897a7bb100de6b4963a13f9e2386b736b9ca5
+SHA512: 25f91c9026051a83c996404ebc1ad4bef357384b436e788fba4e45a4d5e1d7bc9831ab6850c18b86a3309355968ede237d9ed7d41e18ac51aecc25b7ed1bd7cb
+Description: 本插件去掉了legacy64依赖，但可能会造成安全模式，有问题请用源里的另一款！SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。Smile 滫威锋网友提供，SneakyCam去除兼容层，直接安装插件本体。使用基板作者的Allemand (OldABI v2) 修改。
+Name: SneakyCam 隐私相机-Rootless
+Author: Spark
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
 Package: com.anthopak.springcuts-rootless
 Architecture: iphoneos-arm64
 Version: 1.4
@@ -343,6 +601,144 @@ ModernDepiction: https://repo.anthopak.dev/depiction/native/com.anthopak.springc
 Icon: https://repo.anthopak.dev/assets/com.anthopak.springcuts-rootless/icon.png
 Author: AnthoPak <anthopakdev@gmail.com>
 
+Package: com.ioscreatix.sugarcanes
+Architecture: iphoneos-arm64
+Version: 1.4-1
+Section: 其他插件备份
+Maintainer: 超级小白
+Installed-Size: 388
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.ioscreatix.sugarcane
+Filename: debs/SugarCane_亮度百分比_1.4-1_iphoneos-arm64.deb
+Size: 32492
+MD5sum: a7f00d1801d81c8fb8bf411b6e36a763
+SHA1: e9c713ad0aeeae396e970ed29741f71768a8de00
+SHA256: 2f414607483d186a138b480bb6ee874f0d8856d885ce2a4d69bf8e3e30a53578
+SHA512: 85043b04d0c1f66e1d70ee04c7edf0d061d28a829d41c9a119a4fcbb2063ecc055239d44cb5b2f81fe9600d55f231d91a7b818db080b6fc0bdf7204f3385d1da
+Description: 控制中心亮度及音量模块显示百分比
+ * Percentage indicator for Control Center sliders with preferences on iOS 15-17
+Name: SugarCane 亮度百分比
+Author: iOS Creatix & 超级小白
+Icon: https://TrollStoreX.Github.io/sileodepiction/SugarCane/icon.png
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/SugarCane/js.json
+
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64
+Version: 1.3.7
+Section: 其他插件备份
+Maintainer: Charlie Leung
+Installed-Size: 4460
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Filename: debs/TrollOpen_分屏_1.3.7_iphoneos-arm64.deb
+Size: 1120828
+MD5sum: 0574d08bab42a41a678f24e332bb8816
+SHA1: c6ec6c4697c4c24350b10aa7a2af6e7749229afb
+SHA256: 9773bf1fd716646ebc9a17df46cee831f1c746158e8ad408643796dc2a0819b8
+SHA512: 87be7a82b02162dabe35053b4980b48577ea7013f180566cd6362823b24d7cd07105a8eb3fa0f6e6447e71847ddc36c002bb2e732e1adfd8cd269ef11f0faf6d
+Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开版，无后续更新，不需要反馈 bug。QQ 群：1094778353，后续付费更新联系群主或群管理。小黑子闭嘴吧，看看什么是最强分屏！
+Name: TrollOpen 分屏
+Author: Charlie Leung
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/trollopenjb/js.json
+
+Package: com.huami.wcpush2chat
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 其他插件备份
+Maintainer: huami
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WCPush2Chat_1.0_iphoneos-arm64.deb
+Size: 8484
+MD5sum: 6732a50b15409ecbf059e6bab326e178
+SHA1: 76eb145d8e40dbc32720dbda9695d6ddf08d5c3f
+SHA256: 12fbc41cd91da2c0dc0545d825dbee6d0bf2a00800d1ed338ae49535f7104a38
+SHA512: a46d82f6786565ea951536cba240c961e064574b5f8bbe31c06635447d904ea0ec67228769b15bfe60bbc70053eee1559980ebea4ef7781f29ee2b4945c483ed
+Description: WCPush2Chat
+Name: WCPush2Chat
+Author: huami
+
+Package: com.82flex.wtvrbglauncher
+Architecture: iphoneos-arm64
+Version: 0.0.3
+Section: 其他插件备份
+Maintainer: Lessica
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/WTVRBGLauncher_rootless_0.0.3_iphoneos-arm64.deb
+Size: 5944
+MD5sum: 93d07bbdc75e49728ef05149cd3c4c90
+SHA1: a6496db70ff3ba4ca970603a4fce98ce41392dfa
+SHA256: 52dbc6e1616f49b19b0441a8685de881294e7d3925232f2abe6ef80b9e33efc3
+SHA512: c3aae9b280debcf70fe34e4687f567c1709d523561d6415587145ca1f6e0017714c3da4a61ad8321cae4bc123bda602dcef6187f25fdb8f56a9892a84317b14a
+Description: App内调用输入法的“语音转文字”功能时，免去跳转的过程；支持微信输入法，百度输入法，讯飞输入法，搜狗输入法。无开关，安装即可生效。
+Name: WTVRBGLauncher(rootless)
+Author: Lessica
+
+Package: cn.llld.snapshottool
+Architecture: iphoneos-arm64e
+Version: 4.2-2+debug
+Section: 其他插件备份
+Maintainer: 来了老弟
+Installed-Size: 1644
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/cn.llld.snapshottool_4.2-2_debug_iphoneos-arm64e.deb
+Size: 516568
+MD5sum: b6533244d44fe302bf4ff0611e4e51e6
+SHA1: c8ea2f4844e4603856e2e3d78b3b20d1f2a938e1
+SHA256: 8a570da2e1f7263e46b22a30fa732ef09969a290290bf2246d34f6cfe243976c
+SHA512: d315128d58c25f2c40c3bbf27b89aa1c0406308a318c3bfd9ce314fe2342cd034f27ec6cedabfde5bf63dc86f199e040279827268399119468c5fc0d0552881d
+Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，无水印拿图，直接分享，复制到剪切板，图片分割，文字水印，涂鸦，截图，保存到相册，圆角处理，直接马赛克等功能，特意支持telegram,nicegram,swiftgram等应用，禁止截图或私密群组的图片保存到粘贴板和相册）。***(商店应用有百万千万级，非100%应用或场景支持，不可能挨个应用测试)***
+Name: STTool
+Author: 来了老弟
+icon: https://huayuarc.github.io/icon/SnapshotTool.png
+SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
+
+Package: com.aa22qq.axiskey
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 其他插件备份
+Maintainer: aa22qq
+Installed-Size: 388
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.aa22qq.axiskey_1.0.0_iphoneos-arm64.deb
+Size: 26392
+MD5sum: 274a7be9176932006b22b748d327217a
+SHA1: 520d5f226f7759542bc7350d77d3935df21fa8f5
+SHA256: 2cc1bcc89991e3269c2485bac59e244bff3dceacda534ce4c3b35cc8c0950f9a
+SHA512: 825b3302f2ccf3c0e56fcd1e786107e73165676ed3f61ddfc054f99ee4d77d112fa5245ffe4a028e3f6fecc50e22b5bdf0bf75a304f3cec47c4d010010670970
+Description: 结合物理按键与六轴空间方向的高效插件，支持连击与长按秒开微信扫一扫及付款码等常用功能。小伙伴需要什么功能，慢慢添加吧。感谢大家的支持，为爱发电……✌️
+Name: AxisKey 多维轴向按键
+Author: aa22qq
+icon: https://huayuarc.github.io/icon/axiskey.png
+
+Package: com.aa22qq.lockeventringer
+Architecture: iphoneos-arm64e
+Version: 15.0.0
+Section: 其他插件备份
+Maintainer: aa22qq
+Installed-Size: 688
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.aa22qq.lockeventringer_15.0.0_iphoneos-arm64e.deb
+Size: 41608
+MD5sum: 30c3b208a6496b45b695fb9eaa0703ce
+SHA1: ecc4bba9736143692a19cad5d7255c70fd2675f3
+SHA256: cd4a1c46ac65374c52874f6ed63ebc04dfa42ce129a216994db6dc9f3dbc5974
+SHA512: de2a29cc113e30435dc3dca0f67346e6bff8bae415e9ec55d9993d20e4c1185d4275be4e9780bc86c6c92af0c449a70d30776311c4c05dd52756945d38f17241
+Description: 自动控制 iPhone 响铃静音状态，支持命令行静音控制与设置启动停止开关，控制中心开关,灵动岛/HUD 弹窗的自定义隐藏开关，添加锁屏时振动开关，添加铃声音量跟媒体音量控制。
+  系统兼容:
+   - 支持 iOS 15.0 至 iOS 17.x 
+  功能一 (LockEventRinger):
+   - 锁屏时自动开启响铃，解锁时自动恢复静音；内置状态校验逻辑，完美规避下拉通知中心。
+  功能二 (RingerManagerControl):
+   - 支持配合 Powercuts / RemoteCompanion / notifyutil 等控制静音状态与灵动岛 HUD 响应。
+   - 开启静音: notifyutil -p com.ringer.control.mute
+   - 关闭静音: notifyutil -p com.ringer.control.unmute
+   - 状态切换: notifyutil -p com.ringer.control.toggle
+Name: LockEventRinger 静音控制
+Author: aa22qq
+icon: https://huayuarc.github.io/icon/lockeventringer.jpg
+
 Package: com.axs.clean
 Architecture: iphoneos-arm64
 Version: 5.2.0-14
@@ -361,49 +757,6 @@ Name: AxsClean
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
-
-Package: com.axs.floating-view
-Architecture: iphoneos-arm64
-Version: 1.6.0-6
-Section: 其他插件备份
-Maintainer: Axs
-Installed-Size: 2700
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/Fv分屏破解版_1.6.0-6_iphoneos-arm64.deb
-Size: 652264
-MD5sum: c5542fff67b25856a2671de91dfbb90b
-SHA1: aaa229d869c6007c4b7e8cec6cbe509ac9cad453
-SHA256: 355189d3d2019f067dc8903af9e672662ff6b3aab71924b9fd0665160bb0cc24
-SHA512: f61d200b19d26d6e220adae234fd510705414ebe606337d20cb10c5f32e75518c5b1d2859610d169c297735fde7a31bc996fc9ea932d71f59406e221b1969953
-Description: 温馨提示:
-  * 1、仅供个人备份与学习研究使用。
-  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
-  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
-  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
-  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
-Name: Fv分屏破解版
-Author: be-huge
-Icon: https://axs66.github.io/pro/icon/svp.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
-
-Package: com.axs.notificationfilter
-Architecture: iphoneos-arm64
-Version: 1.0.1
-Section: 其他插件备份
-Maintainer: Tune
-Installed-Size: 908
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/Notification_Filter消息过滤_1.0.1_iphoneos-arm64.deb
-Size: 216288
-MD5sum: 124a538b36015ca01432e6823c381b0f
-SHA1: fdb9e06cba57861d41cddab7b3b6969a7594b5c8
-SHA256: 1b009bade229cd6f057199c4e1f8743f52a3347b4b805130dc757376348aaff3
-SHA512: c745450011bc597ed3d94882848658c22042d8ebafad7f9a66dd7989c4cb8a396c515933d51312079c7d4f474ca2a236fd93a1215c1f4a040de90bc997c86f19
-Description: 为越狱的iOS提供强大的通知过滤功能
-Name: Notification Filter消息过滤
-Author: Tune
-Icon: https://axs66.github.io/pro/icon/notificationfilter.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/notificationfilter/js.json
 
 Package: com.axs.tweakshub
 Architecture: iphoneos-arm64
@@ -433,76 +786,6 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
 
-Package: com.be-huge.insulation
-Architecture: iphoneos-arm64
-Version: 0.1.38.1
-Section: 其他插件备份
-Maintainer: doimty
-Installed-Size: 828
-Depends: firmware (>= 15.0)
-Filename: debs/insulation_0.1.38.1_iphoneos-arm64.deb
-Size: 59736
-MD5sum: 3ae4f6e2ab07e41877e48bf64d8c24c2
-SHA1: 5b5e788850e64d1fdf32871e8ab83bf079b906d1
-SHA256: 165ddc794943ff3534df11429c745f1c6f76dfcc47c1cae8ddcffbf8e735e2ab
-SHA512: 32477e0b10d376b599e428f97abeef87ee4b495d9db303bf5517d7af5bde0d7966b026fb00c9be4aed48c3e1b6d33216f31aa04eec9fdd2044edb511dd35ae8c
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Name: insulation
-Author: be-huge & doimty
-
-Package: com.brend0n.nopassafterrespringsafe
-Architecture: iphoneos-arm64
-Version: 0.0.3
-Section: 其他插件备份
-Maintainer: Brend0n <brendonjkding@126.com>
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: debs/NoPassAfterRespring_Safe_0.0.3_iphoneos-arm64.deb
-Size: 3464
-MD5sum: 0102a6497bb104f153e862e6c5020e6e
-SHA1: dd46a4463147d8b30784f71a4d2fea954e7ca793
-SHA256: 5bf9a0798c41921185fdf4bcc56b001e78261f21061b8b5dfe1181d075f7bd65
-SHA512: b22880b1c84552d892bb636edcdf51c4bd49b433f5dd595b61799988abdbe3ae65f4902afc7d3a4f03e0875e8abd1946512e154d19eeca79587667437f5c4f6f
-Description: Disables passcode after a respring. This version does NOT modify system file. It's safe to use. 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。
-Name: NoPassAfterRespring (Safe)
-Author: Brend0n <brendonjkding@126.com>
-
-Package: com.charlieleung.liquidify
-Architecture: iphoneos-arm64
-Version: 1.3.7-4+repair.4
-Section: 其他插件备份
-Maintainer: 一刀
-Installed-Size: 40749
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/88液态玻璃插件_1.3.7-4_1.3.7-4_repair.4_iphoneos-arm64.deb
-Size: 10747508
-MD5sum: f1aba27c30468ea9647a9193f81934a1
-SHA1: 6376eb390419a2bc5934167333985e35f1a6247a
-SHA256: 4d15e97fee5f9c64ee539e7de6b8019b3cfbd45ba70e3c0e3f04ca0c4135f267
-SHA512: ecf18213fcc5837c41f5812ebfc1fa9e270884ad53ac87d346bf960c36aeabc8f14347eaee7d181e0941858f47a45bdb2edc9ea3b73de6f7058afd5a72dc058c
-Description: 液态玻璃
-Name: 88液态玻璃插件 1.3.7-4
-Author: 一刀
-
-Package: com.charlieleung.trollopenjb
-Architecture: iphoneos-arm64
-Version: 1.3.7
-Section: 其他插件备份
-Maintainer: Charlie Leung
-Installed-Size: 4460
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
-Filename: debs/TrollOpen_分屏_1.3.7_iphoneos-arm64.deb
-Size: 1120828
-MD5sum: 0574d08bab42a41a678f24e332bb8816
-SHA1: c6ec6c4697c4c24350b10aa7a2af6e7749229afb
-SHA256: 9773bf1fd716646ebc9a17df46cee831f1c746158e8ad408643796dc2a0819b8
-SHA512: 87be7a82b02162dabe35053b4980b48577ea7013f180566cd6362823b24d7cd07105a8eb3fa0f6e6447e71847ddc36c002bb2e732e1adfd8cd269ef11f0faf6d
-Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开版，无后续更新，不需要反馈 bug。QQ 群：1094778353，后续付费更新联系群主或群管理。小黑子闭嘴吧，看看什么是最强分屏！
-Name: TrollOpen 分屏
-Author: Charlie Leung
-Icon: https://axs66.github.io/pro/icon/trollopen.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/trollopenjb/js.json
-
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64
 Version: 0.4.1
@@ -520,24 +803,6 @@ Description: 轻量后台守护插件，支持多种运行方式与任务角色�
 Name: StayAlive Lite
 Author: crctdd
 icon: https://huayuarc.github.io/icon/StayAliveLite.png
-
-Package: com.dynamicx.tweak
-Architecture: iphoneos-arm64
-Version: 1.4.8
-Section: 其他插件备份
-Maintainer: 半生年华
-Installed-Size: 1628
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/DynamicX_1.4.8_iphoneos-arm64.deb
-Size: 185212
-MD5sum: 9e2bd7736152544e915ae867a591b6fc
-SHA1: 815ff64c7df93e31d14f972d0c6c552d165bc119
-SHA256: fed4fbf53c1f74a0799332115e00ab69183c9b0087e047e6cb9783f3cba68b99
-SHA512: b01b9c6d9419075ad007a269ccab76aa62e1d6e375121214512da1bb2bda5b7a05367cf50d31c7b9351fcb9bc57551bd543bd820ad3a46959b74617ca5385647
-Description: 万物皆上岛
-Name: DynamicX
-Author: 半生年华
-Icon: https://abc07968695-a11y.github.io/Sileo/DynamicX.png
 
 Package: com.hiddenspace.tweak
 Architecture: iphoneos-arm64
@@ -557,130 +822,6 @@ Description: 通过双指手势打开独立隐藏应用空间，支持可选身�
 Name: 隐藏空间（rootless）
 Author: 隐藏空间项目
 
-Package: com.hk.rootless.cc
-Architecture: iphoneos-arm64
-Version: 2.0.6
-Section: 其他插件备份
-Maintainer: 妖刀
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
-Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration
-Filename: debs/CCLess_rootless_2.0.6_iphoneos-arm64.deb
-Size: 504112
-MD5sum: e28b658022ec5570282763648cb85a53
-SHA1: b0e9a0d607e3772a9e0d955f0ed37c45ccba2c06
-SHA256: e8463c92160ab0b53fa8cd39a2b741d0a338206698d1cbcda4388cbfb9764aa8
-SHA512: e5c56e4da7fc3eec36499011f39ff0284caa1f6353f6581cca92a623249331f147710cb8e297ca2bc8d86fa62153a42289d73b030c1dc991de261220ec47b69c
-Description: 超级控制中心模块集合！
-Name: CCLess++(rootless)
-Author: 妖刀
-SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ccless/js.json
-
-Package: com.huami.wcpush2chat
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: 其他插件备份
-Maintainer: huami
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/WCPush2Chat_1.0_iphoneos-arm64.deb
-Size: 8484
-MD5sum: 6732a50b15409ecbf059e6bab326e178
-SHA1: 76eb145d8e40dbc32720dbda9695d6ddf08d5c3f
-SHA256: 12fbc41cd91da2c0dc0545d825dbee6d0bf2a00800d1ed338ae49535f7104a38
-SHA512: a46d82f6786565ea951536cba240c961e064574b5f8bbe31c06635447d904ea0ec67228769b15bfe60bbc70053eee1559980ebea4ef7781f29ee2b4945c483ed
-Description: WCPush2Chat
-Name: WCPush2Chat
-Author: huami
-
-Package: com.huayuarc.oknaozhongcrack.rootless
-Architecture: iphoneos-arm64
-Version: 0.0.1
-Section: 其他插件备份
-Maintainer: Huayuarc
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: debs/OK闹钟_Crack-Rootless_0.0.1_iphoneos-arm64.deb
-Size: 2992
-MD5sum: ae89de84b9de878f7f6e87693b871be2
-SHA1: 67419e1f5e6bfaba8c792d8836e21a7d275df757
-SHA256: 4571ec3bba88ee8006d87d5c84be3af996cc1c30798398b3a584bc1abdf0c2f0
-SHA512: 1ece1649fb94d6c7d428ff4cf475c74144ccfb1bbb7222f8726e7eb1f0379811b499cac18ad21bf41d7b4427891a896e4c22b9f7f88126fc07da0f3b45bb0229
-Description: 解锁vip，节假日轮班纪念日排班补班报时智能语音提醒倒班大小周指定日期法定工作日等超多功能。
-Name: OK闹钟 Crack-Rootless
-Author: Huayuarc
-
-Package: com.hw.aptv
-Architecture: iphoneos-arm64
-Version: 0.0.1
-Section: 其他插件备份
-Maintainer: 🅷🆆
-Installed-Size: 3932
-Depends: mobilesubstrate
-Filename: debs/🅷🆆_APTV_0.0.1_iphoneos-arm64.deb
-Size: 523092
-MD5sum: 42408ab65822e16542dc1955cef8b1b9
-SHA1: 471b1840374d075729e39cb2eb0693af4c672b7f
-SHA256: 62f7c67ed0c3b3ac10fe0785820a74ed5892cf32ef31d2dec679f5631df841b2
-SHA512: 11ffaf03a2a4b7100aef3202cf110b30d94aeab8ed2ec94286ead32139b2104550090193dc9ededf7d743018710baad5cf1a0849fef86842c85b5b2717c96dd9
-Description: 解锁永久SVIP - TG：@HelloWorld_1024
-Name: 🅷🆆 APTV
-Author: 🅷🆆
-
-Package: com.hw.oknzpro
-Architecture: iphoneos-arm64
-Version: 0.0.1
-Section: 其他插件备份
-Maintainer: 🄷🅆
-Installed-Size: 3548
-Depends: mobilesubstrate
-Filename: debs/🄷🅆_OK闹钟_0.0.1_iphoneos-arm64.deb
-Size: 474784
-MD5sum: c921055b920d3aefb876ac6d4fc1f209
-SHA1: d1ff3ce30c3954d4bd3114b8547468cddb166b88
-SHA256: 1ab8bf19cddb89b59ba073ff130b5333faaabbc8d8dbc2a733707449532745be
-SHA512: dc1205423a582e21da778b998ab2a57e4979a86ffb46f19a5ec079647426bac6dcd5f95d6b5d6da3c7c2f9f56fa51f555ae59441a203c84398a52263cbcdc456
-Description: 解锁VIP TG：@HelloWorld_1024
-Name: 🄷🅆  OK闹钟
-Author: 🄷🅆
-
-Package: com.ioscreatix.sugarcanes
-Architecture: iphoneos-arm64
-Version: 1.4-1
-Section: 其他插件备份
-Maintainer: 超级小白
-Installed-Size: 388
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.ioscreatix.sugarcane
-Filename: debs/SugarCane_亮度百分比_1.4-1_iphoneos-arm64.deb
-Size: 32492
-MD5sum: a7f00d1801d81c8fb8bf411b6e36a763
-SHA1: e9c713ad0aeeae396e970ed29741f71768a8de00
-SHA256: 2f414607483d186a138b480bb6ee874f0d8856d885ce2a4d69bf8e3e30a53578
-SHA512: 85043b04d0c1f66e1d70ee04c7edf0d061d28a829d41c9a119a4fcbb2063ecc055239d44cb5b2f81fe9600d55f231d91a7b818db080b6fc0bdf7204f3385d1da
-Description: 控制中心亮度及音量模块显示百分比
- * Percentage indicator for Control Center sliders with preferences on iOS 15-17
-Name: SugarCane 亮度百分比
-Author: iOS Creatix & 超级小白
-Icon: https://TrollStoreX.Github.io/sileodepiction/SugarCane/icon.png
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/SugarCane/js.json
-
-Package: com.iosdump.memorycontrol
-Architecture: iphoneos-arm64
-Version: 1.3
-Section: 其他插件备份
-Maintainer: iosdump
-Installed-Size: 780
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/MemoryControlX_1.3_iphoneos-arm64.deb
-Size: 91796
-MD5sum: dece97dc045a8ebf678f0a936a3be267
-SHA1: 65c9900ef895aea5e7c27595035bbb3a80cf3669
-SHA256: f5cc68e2cea4e4afc6cb156f139106fcc7cd57f6559f2fdc54c13f39102bc050
-SHA512: cf7bbfdfad8f75742e19aa0311347d7d84917d76bce8f72e656bfa9e70d44b7e0b17b615a0cb2b2cc2d66f781e17c3fe422f62deda35a0ee2e7c591e3d0caeee
-Description: iOS 14-17 进程内存与优先级调整
-Name: MemoryControlX
-Author: iosdump
-
 Package: com.iosdump.shellx
 Architecture: iphoneos-arm64
 Version: 11.0
@@ -698,23 +839,6 @@ SHA512: 09c7afd8969ef461a0460b85e2cc5b1f8eefdfea52d5ffa36399d5bc2041761e03653ab1
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Name: SHELLX
 Author: iosdump
-
-Package: com.jumping.aemuloauto
-Architecture: iphoneos-arm64
-Version: 0.2.0
-Section: 其他插件备份
-Maintainer: jumpinglds
-Depends: mobilesubstrate
-Filename: debs/AemuloAuto_0.2.0_iphoneos-arm64.deb
-Size: 22248
-MD5sum: 3d98ff401c24ba3902b6a5ba231b6771
-SHA1: 4ddf136d42972e5d404e758d4d42b70ef92add68
-SHA256: 3679109ee2d1e932cbeb62a1153414594d2c43c1a2cccfdf24f4e7fd64b79fba
-SHA512: c9c52a5d46c791114271e71961145697e5e2c5c4b76d3583aabbe9b68e6aefcc365e39795cd85a3494b74aa9b63ec816d1a71ced8ecc11f1d872509624510082
-Description: Aemulo 自动模拟（免手动操作 + 后台常驻）
-Tag: purpose::tweaks
-Name: AemuloAuto
-Author: jumpinglds
 
 Package: com.jumping.applock
 Architecture: iphoneos-arm64
@@ -747,23 +871,6 @@ SHA512: 401a1e0fa5ba1990c6964add279ac513ffddc9fc3031f70ae1abff7b1071563c378204c6
 Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
 Name: AppLock
-
-Package: com.jumping.thermaldetect
-Architecture: iphoneos-arm64
-Version: 1.0.32
-Section: 本源自创
-Maintainer: jumping8
-Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
-Filename: debs/com.jumping.thermaldetect_1.0.32_iphoneos-arm64.deb
-Size: 235208
-MD5sum: b11ff8b81d7bf14f5ea364962c5d7258
-SHA1: d1bb97152a20e4ad25083fa0882eaa4f12673a7d
-SHA256: d37f98e44a6fa28bc7f6ec84675f124d5c16971e784b097bbdb642469a98969f
-SHA512: 780a2a713076cf8599f146ef64c81298ea60c9a349e7736024a604bec5b0261ab835cb7cfec8513ba3fe27c87ea8c62b75d0e16d3c429f24d301cd34672c8422
-Description: 定位导致设备过热/耗电的进程/插件/App（thermalState + 每进程 CPU + 插件 Filter 匹配）（无根/rootless 版：安装到 /var/jb，适用 Dopamine 等无根越狱；roothide 环境请装隐根版）
-Name: 耗电发热排行榜
-Author: jumping8
-Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
 
 Package: com.jumping.thermaldetect
 Architecture: iphoneos-arm64
@@ -800,6 +907,23 @@ Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
 
+Package: com.jumping.thermaldetect
+Architecture: iphoneos-arm64
+Version: 1.0.32
+Section: 本源自创
+Maintainer: jumping8
+Depends: org.coolstar.ellekit | mobilesubstrate | com.ex.substitute
+Filename: debs/com.jumping.thermaldetect_1.0.32_iphoneos-arm64.deb
+Size: 235208
+MD5sum: b11ff8b81d7bf14f5ea364962c5d7258
+SHA1: d1bb97152a20e4ad25083fa0882eaa4f12673a7d
+SHA256: d37f98e44a6fa28bc7f6ec84675f124d5c16971e784b097bbdb642469a98969f
+SHA512: 780a2a713076cf8599f146ef64c81298ea60c9a349e7736024a604bec5b0261ab835cb7cfec8513ba3fe27c87ea8c62b75d0e16d3c429f24d301cd34672c8422
+Description: 定位导致设备过热/耗电的进程/插件/App（thermalState + 每进程 CPU + 插件 Filter 匹配）（无根/rootless 版：安装到 /var/jb，适用 Dopamine 等无根越狱；roothide 环境请装隐根版）
+Name: 耗电发热排行榜
+Author: jumping8
+Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
+
 Package: com.jumping.wxcallmute
 Architecture: iphoneos-arm64
 Version: 1.0.47
@@ -815,44 +939,6 @@ SHA512: 9b25aef4f8b3203d99bade766e29defa92450785f6f8418dfe53712388fb7da21b7f87d2
 Description: 拨打时和接通后都静音麦克风，避免小孩误触通话，或者不知何时接通，这边讲话被对方误听到的尴尬场景！仅自用学习研究！24小时内请卸载
 Name: 微信通话助手
 Author: jumping
-
-Package: com.lclrc.exacttime
-Architecture: iphoneos-arm64
-Version: 2.0.4
-Section: 其他插件备份
-Maintainer: SquidForce
-Installed-Size: 1284
-Depends: mobilesubstrate
-Conflicts: com.gilshahar7.exacttimemail, com.gilshahar7.exacttimephone, com.gilshahar7.exacttimemessages
-Filename: debs/ExactTime_-_给个准确时间，OK？_2.0.4_iphoneos-arm64.deb
-Size: 99684
-MD5sum: 77d79dd1108ac7109a1f9d346a68ac1c
-SHA1: 48d2997698a692a1ccf0a45483d5ae4481052a60
-SHA256: 5545bca7994ab7267d036a4bac8b505cd39b29d805cfdde1c48f85ab39f57394
-SHA512: d8c0310ce0f50bea72d6604f54997d402348a9b4c0ba941c258d6b5b085a8bdf46735944f1ae1d2d6eceeb57954a7f99633569ba933f5e22134b999d7129247b
-Description: 在通知、信息、电话、邮箱中显示准确时间，闹钟中显示剩余时间。Shows the exact time of notifications, messages, calls and emails, and show remain time of alarms.
-Name: ExactTime - 给个准确时间，OK？
-Author: gilshahar7, SquidForce
-Icon: file:///var/jb/Library/PreferenceBundles/ExactTimeprefs.bundle/ExactTime@3x.png
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.exacttime/depiction.json
-
-Package: com.lclrc.hammerit
-Architecture: iphoneos-arm64
-Version: 1.7.1
-Section: 其他插件备份
-Maintainer: lclrc(SquidForce)
-Installed-Size: 3808
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
-Filename: debs/Hammer_It_1.7.1_iphoneos-arm64.deb
-Size: 978728
-MD5sum: 25bd62b11049cdaeafead7e93f91d390
-SHA1: 01675a8527d0fd7bea01e3a26841a08ab95de4d0
-SHA256: 6c9bf06534e5cf83ce391cf701c7f944b47613ac88c92f6dc17b98a1f672de0c
-SHA512: 4075d302861bfcec0846f639316a82655d0b66ee7133de95cc29da7dce086b40f2b06a1b4935c9ab19fd3c70a48eff55a0a7e18e4eb3cb1bf6d93b4c7e2342e8
-Description: Control your text or translate as you wish.
-Name: Hammer It
-Author: lclrc(SquidForce)
-Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 
 Package: com.lessica.camover
 Architecture: iphoneos-arm64e
@@ -926,137 +1012,6 @@ Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
-Package: com.nahtedetihw.loopvideos-rootless
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: 其他插件备份
-Maintainer: ETHN <ethanwhited2208@gmail.com>
-Filename: debs/LoopVideos-Rootless_1.0_iphoneos-arm64.deb
-Size: 3116
-MD5sum: 11edeb60ec4edf80cda9969866ad32be
-SHA1: 77e7839220572638e570f79bc858aa62c9913461
-SHA256: b9cc5f83951bcef8b9c8adbd0f8515a32ad3ea418559c6b9f1c2793262e90435
-SHA512: f04b990a4e5a3c0cbf44e66c182164c8d9b330481152188445bdbcd20e2c3df723b4eebd6e67ad979399056bcd6bb017b756e2e5e49fec0ae36abadca552511c
-Homepage: https://nahtedetihw.github.io
-Description: Loop videos in Photos app!
-Tag: role::enduser
-Name: LoopVideos-Rootless
-Depiction: https://nahtedetihw.github.io/depiction/web/com.nahtedetihw.loopvideos-rootless.html
-SileoDepiction: https://nahtedetihw.github.io/depiction/native/com.nahtedetihw.loopvideos-rootless.json
-ModernDepiction: https://nahtedetihw.github.io/depiction/native/com.nahtedetihw.loopvideos-rootless.json
-Icon: https://nahtedetihw.github.io/assets/com.nahtedetihw.loopvideos-rootless/icon.png
-Tags: compatible_min::ios14.0, compatible_max::ios16.7.1
-Author: ETHN <ethanwhited2208@gmail.com>
-SomeOtherEntryToControl: True
-
-Package: com.nahtedetihw.nowidgetlabels.lans233
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: 其他插件备份
-Maintainer: ETHN <ethanwhited2208@gmail.com>
-Filename: debs/NoWidgetLabels隐藏小组件标题_1.0_iphoneos-arm64.deb
-Size: 3656
-MD5sum: a389169b589ef84e2f147effb6a0772e
-SHA1: 8588d6245bfeabf85f23137b3dea8d43e995dfba
-SHA256: 3cb887468a3f1c84fcc441976b4c8bd309f052a5162f7daf717c54d8d3f92ec5
-SHA512: 84aacaffeaa27f7b32d518689f9b0c668846163b41905ebb860acfc06a5c10949d4065e484ed87aeb5a3cf33f7ad7ff92b74dd4f711b22f5b074fd52746d4a26
-Description: 能够隐藏小组件的标题，仅支持14至16.2版本
-Tag: role::enduser
-Name: NoWidgetLabels隐藏小组件标题
-Icon: https://nahtedetihw.github.io/assets/com.nahtedetihw.nowidgetlabels-rootless/icon.png
-Tags: compatible_min::ios14.0, compatible_max::ios16.2
-Author: ETHN <ethanwhited2208@gmail.com>
-SomeOtherEntryToControl: True
-
-Package: com.nan.disablethermalmonitord
-Architecture: iphoneos-arm64
-Version: 0.1.0
-Section: 其他插件备份
-Maintainer: zhaonan
-Depends: plutil
-Filename: debs/Disable_Thermalmonitord_0.1.0_iphoneos-arm64.deb
-Size: 1228
-MD5sum: 352e3ad234ef47b37cccbece0787b7f2
-SHA1: a461c5e56ae6230d5acd4f947c58fa57f8c753c8
-SHA256: dc029f0ffa6a68b94381ceccb911368b45c15527d15fc6b3b340def129e62d3a
-SHA512: af793301d0a5410b0b9b44ccc9d1ea3eed237d8041738f256cadb9d159890117db91cf53e286d5dde18968874e71bbaf7e7cc9643feb556a0c12ccb8943ebc89
-Description: 关闭 thermalmonitord，可能防温控，低电量降频应该失效
-Name: Disable Thermalmonitord
-Author: zhaonan
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disablethermalmonitord/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-
-Package: com.nan.disableupdates
-Architecture: iphoneos-arm64
-Version: 0.1.1
-Section: 其他插件备份
-Maintainer: zhaonan
-Pre-Depends: file-cmds
-Filename: debs/Disable_Updates_0.1.1_iphoneos-arm64.deb
-Size: 1124
-MD5sum: 3ef02994d44cd6b9c16527ca00e35fe5
-SHA1: 27da117d5df37787ed2126271ecee93f69ab03c0
-SHA256: 88dab19f5503a4e806350555f4dc79d9f6685053313a67dce0f20e4f5ec51072
-SHA512: 48a0c41d5a013a1ed19851adf4f8c629f4bef2aacbb4185485b763694732e9b68b3e13533585f9d8d0bc601352daa1ce9a37a580b3f5cc0a200011f746ec6dfd
-Description: 通过锁定 /var/MobileSoftwareUpdate/MobileAsset/AssetsV2 来阻止系统更新
-Name: Disable Updates
-Author: zhaonan
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.disableupdates/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-
-Package: com.nan.givemedeb
-Architecture: iphoneos-arm64
-Version: 0.3.1
-Section: 其他插件备份
-Maintainer: zhaonan
-Depends: coreutils, sed, gawk
-Filename: debs/Give_me_deb_0.3.1_iphoneos-arm64.deb
-Size: 2232
-MD5sum: 7f1089f593a91f836cb67db047aca422
-SHA1: 9afc30a23b6ab1c1adb14c86d26a489235b03972
-SHA256: c2ae0bbce2bdbab6bd93080e9337cbe885ec964fb1072b1426ce24062b976ade
-SHA512: 01d9b738b9e64be6164836d1bb15e6781c234a36d8f1bf16f54fc275a85571cce2c528519619df0b2d9e2a72b600740b4d33ef4227546a3336f515bee1c540a9
-Description: 尝试保存 apt 缓存目录下所有 deb
-Name: Give me deb
-Author: zhaonan <invalidunit@icloud.com>
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.givemedeb/js.json
-Icon: https://invalidunit.github.io/sileodepiction/Default/image_fix.png
-
-Package: com.netskao.filzacrack
-Architecture: iphoneos-arm64
-Version: 1.1-9
-Section: 其他插件备份
-Maintainer: Nets
-Installed-Size: 120
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/Filza_Crack_1.1-9_iphoneos-arm64.deb
-Size: 28688
-MD5sum: 3b89e527013bd37ddc15f02a7de80f20
-SHA1: 1545dafe4597a70920258db2a90caad7b6893f2f
-SHA256: 0d05e35edee2ce19b472a7a47805098219e04ce251ac296d70898592112eaf11
-SHA512: a68641bcf432a2acb67528c1ac1a1313b2e6aedfa663fe7784202c31684c34aec69608c78c04f558cd0ca325a1fdb9bc72763b3eb8f96d14f2f1cfe680b7874d
-Description: Filza Crack
-SileoDepiction: https://jailrepo.initnil.com/api?Package=com.netskao.filzacrack
-Name: Filza Crack
-Author: Netskao
-
-Package: com.netskao.flexlist
-Architecture: iphoneos-arm64
-Version: 1.4-2
-Section: 其他插件备份
-Maintainer: Nets
-Installed-Size: 5020
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/FLEXList_1.4-2_iphoneos-arm64.deb
-Size: 1322272
-MD5sum: f34cb5ca354c30a0b97f5c40f0d5ceca
-SHA1: 32e48a2bb08c90968035afa33ad095fe126351c7
-SHA256: 003415695a15b458fb15a1d1007ad2ce5d03fdc2e2f7383831851b304593b466
-SHA512: 6f9e5949de06673e0b108a7e4511c6f574c48774ad69217023caa3230312750e02236897be6440e8de261278ddc6c4e40bb3cc806bd9c0921942a9496464403a
-Description: FLEXList is a wrapper tool for FLEX Tool
-Name: FLEXList
-Author: Netskao
-
 Package: com.opa334.ccsupport
 Architecture: iphoneos-arm64e
 Version: 1.3.13-2-15+debug
@@ -1078,50 +1033,6 @@ Name: CCSupport
 Author: opa334
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
 
-Package: com.ps.recordpause
-Architecture: iphoneos-arm64
-Version: 2.0.7
-Section: 其他插件备份
-Maintainer: PoomSmart
-Installed-Size: 216
-Provides: org.thebigboss.recordpause, com.spicat.recordpause
-Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
-Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
-Replaces: org.thebigboss.recordpause, com.spicat.recordpause
-Filename: debs/RecordPause-2.0.7-iphoneos-arm64.deb
-Size: 11786
-MD5sum: 3968671729a8d2aaf53fcabbeb90f348
-SHA1: 611f532fd0420147ad2880b8ccd8d5534baa92aa
-SHA256: 6f6caa54f78d06b629c9b807b0f95a5bbe2100350a55848895de931f10a07ecb
-SHA512: 21c1535f41e3620cc32d60d4a7ce87c6b6b3aa7eee4fc6bc473c19b96e5635360f2bdab47768e1767278a6bf3a43aae5d97013cd9b27a8162adc173342c82058
-Description: Pauses/resumes video recording in iOS Camera app.
-Name: RecordPause
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
-SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
-
-Package: com.ps.recordpause
-Architecture: iphoneos-arm64
-Version: 2.0.7
-Section: 其他插件备份
-Maintainer: PoomSmart
-Installed-Size: 216
-Provides: org.thebigboss.recordpause, com.spicat.recordpause
-Depends: mobilesubstrate, firmware (>= 9.0), firmware (<< 18.0)
-Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
-Replaces: org.thebigboss.recordpause, com.spicat.recordpause
-Filename: debs/RecordPause_2.0.7_iphoneos-arm64.deb
-Size: 11888
-MD5sum: 02364e0e7793361fc68b1886152bfff4
-SHA1: dbfe0ad114c2720d2da438e9b227f3942012aad4
-SHA256: d42f2bfa00317c71c0ef675eaaa7fa3e7d5d0f3fc1a8dc3a5afa718a34cd4e4e
-SHA512: 9d052f8bfd23117d4fbd0292cbade698e1a79e8753e41c3abae340d18fef853a25e3d23b858d788cc9c8dacc9c61b32af321ddd0d3c33d09fa81cbde1b013cfe
-Description: Pauses/resumes video recording in iOS Camera app.
-Name: RecordPause
-Author: PoomSmart
-Depiction: https://poomsmart.github.io/repo/depictions/recordpause.html
-SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/recordpause.json
-
 Package: com.sini.autoscroll15
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -1140,22 +1051,23 @@ Author: pxcex
 icon: https://sini921.github.io/repo/sileodepiction/icon/auto.png
 
 Package: com.sini.baiduhook
-Name: 百度去开屏及导出按钮
-Icon: https://sini921.github.io/repo/sileodepiction/icon/baiduhook.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/baiduhook/js.json
-Author: ylr <ylr638058@gmail.com>
-Description: 百度去开屏以及添加导出按钮，ylr制作投稿
-Depends: mobilesubstrate,firmware (>= 14.0)
-Maintainer: ylr <ylr638058@gmail.com>
-Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.5.5
+Section: 其他插件备份
+Maintainer: ylr <ylr638058@gmail.com>
 Installed-Size: 92
+Depends: mobilesubstrate,firmware (>= 14.0)
 Filename: debs/com.sini.baiduhook_1.5.5_iphoneos-arm64.deb
 Size: 10588
 MD5sum: b688e1f6da7bc825df8d88e1a777330a
 SHA1: d960b7b2b1c83ef639d7dfc6e4a41b9523d1355d
 SHA256: c68c5ce4dd67de9bb6a87901f1143cceb3f85368035ddab01d3da761b4fafabf
+SHA512: 670d99cc583e5ead89dabddcc76a76dd288aea556b788ead328246c757420b142478e7ad5a490b553d7f59bb34051029447f54e9370fa2a3aed2ad2613e18640
+Description: 百度去开屏以及添加导出按钮，ylr制作投稿
+Name: 百度去开屏及导出按钮
+Icon: https://sini921.github.io/repo/sileodepiction/icon/baiduhook.png
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/baiduhook/js.json
+Author: ylr <ylr638058@gmail.com>
 
 Package: com.sini.lynxtwo
 Architecture: iphoneos-arm64
@@ -1175,24 +1087,6 @@ Name: Lynx 2
 Author: MTAC
 icon: https://sini921.github.io/repo/sileodepiction/icon/lynxtwo.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/lynxtwo/js.json
-
-Package: com.squidforce.disablepastealert16
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: 其他插件备份
-Maintainer: SquidForce
-Installed-Size: 168
-Filename: debs/禁用iOS16_粘贴警告弹窗和粘贴提醒_-_DisablePasteAlert16_1.0_iphoneos-arm64.deb
-Size: 4060
-MD5sum: c78c62363524db0f05f54c1849c2ee69
-SHA1: 614c13a66ca0f0ae4d571e5b3259edb4c447190a
-SHA256: 2819f681724492bce6b66b76da8244a3eb2e477900bfddcebbe3071a5c2a8cf4
-SHA512: 40ee1006a27804a9b9d8708aa2a37c438f824f27d4cb2a322a20d950d55bf4b22cd32877d5a4c804e5628477a55cefa99497dc1938ce6f0bd2fe4a6798e77e0b
-Description: 1. 禁用iOS16+粘贴警告弹窗，并自动允许
- 2. 禁用粘贴提醒
- * 如只需要禁用警告弹窗，可以降级安装版本0.0.1
-Name: 禁用iOS16+粘贴警告弹窗和粘贴提醒 - DisablePasteAlert16
-Author: SquidForce
 
 Package: com.sunshinesong.native-island
 Architecture: iphoneos-arm64
@@ -1251,24 +1145,6 @@ Description: xina越狱守护进程
 Name: XinaBlackList
 Author: xina520 <3608063@qq.com>
 
-Package: com.xuegao.automessage
-Architecture: iphoneos-arm64
-Version: 1.2-4
-Priority: optional
-Section: 其他插件备份
-Maintainer: Xuegao
-Installed-Size: 1024
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/AutoMessage_1.2-4_iphoneos-arm64.deb
-Size: 290100
-MD5sum: 3a322a052b5812290fc6cc3c26393375
-SHA1: 06d6538f4a1ed62b25449883bbf76522a9f2004a
-SHA256: ac08e73b348957d67d50ed37e559d0e80c45416be978ff73baf1f54be642bfe1
-SHA512: ec0b084231836df4133909bc13ff364c11e853896a0b6f25cb81733a34cd23e4aadc0b873a824be3ee57de30a4eaf82ff3dad6f139bcda9ce574fbfebf2436be
-Description: 抖音自动消息发送插件，支持每日自动发送消息
-Name: AutoMessage
-Author: Xuegao
-
 Package: com.xx.supervolume
 Architecture: iphoneos-arm64
 Version: 0.1.20
@@ -1285,25 +1161,6 @@ Description: Independent AVPlayer and AVAudioPlayer volume with optional playbac
 Name: 多路音频控制
 Author: xx
 Icon: file:///var/jb/Library/PreferenceBundles/SuperVolumePrefs.bundle/icon@3x.png
-
-Package: Flex3beta
-Architecture: iphoneos-arm64
-Version: 1:3~Beta92
-Section: 其他插件备份
-Maintainer: John Coates
-Depends: mobilesubstrate, firmware (>=12.2) | org.swift.libswift (>=5.0), firmware (>= 9.0)
-Conflicts: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, Flex3ToolsOnly
-Replaces: Flexpackage, Flexpackagebeta, com.fuyuchi.flex, Flex2packagebeta, Flex2package,  com.fuyuchi.flex2, Flex2Blackpackagebeta, com.johncoates.Flex3, Flex3FeatureCatalog, Flex3ToolsOnly
-Filename: debs/Flex3beta_1_3_Beta92_iphoneos-arm64.deb
-Size: 9650236
-MD5sum: 7bfc71350b6ca07cb7d10262527b49b5
-SHA1: 100ac07eadd2a4fd4adf63a606aab2cfce314ca5
-SHA256: 73c90c9fb64ba9fbadc22b6b7fa823ea6055a04195f882ae5a4c8c8c2f73242c
-SHA512: 27732d58a7f0287d05a86486381e412003370aa94aad0cf63297ad50ad3e2cc5ca59ce60f9e342466b83b82ae7695a586af3ccd5fa85bfc2c2762354e4c85786
-Description: 开发您自己的调整并在Flex社区云上共享。
-Name: Flex 3 Beta92
-Recommended: com.rpetrich.rocketbootstrap
-Author: John Coates
 
 Package: im.mjh.doleo
 Architecture: iphoneos-arm64
@@ -1327,6 +1184,23 @@ Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.html?v=0945bdb0e780
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=0e1406951917
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=0e1406951917
 Tags: compatible_min::ios15.0
+
+Package: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 0.1.38.1
+Section: 其他插件备份
+Maintainer: doimty
+Installed-Size: 828
+Depends: firmware (>= 15.0)
+Filename: debs/insulation_0.1.38.1_iphoneos-arm64.deb
+Size: 59736
+MD5sum: 3ae4f6e2ab07e41877e48bf64d8c24c2
+SHA1: 5b5e788850e64d1fdf32871e8ab83bf079b906d1
+SHA256: 165ddc794943ff3534df11429c745f1c6f76dfcc47c1cae8ddcffbf8e735e2ab
+SHA512: 32477e0b10d376b599e428f97abeef87ee4b495d9db303bf5517d7af5bde0d7966b026fb00c9be4aed48c3e1b6d33216f31aa04eec9fdd2044edb511dd35ae8c
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
 
 Package: iya.banana.hide2less.compat
 Architecture: iphoneos-arm64
@@ -1362,23 +1236,6 @@ Description: FreePIP is a tweak to un-snap and scale the view of Picture-in-Pict
 Name: FreePIP
 Author: Soh Satoh
 
-Package: jp.uzra.getdown
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: 其他插件备份
-Maintainer: uz.ra
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: debs/GetDown-1.0-iphoneos-arm64.deb
-Size: 3498
-MD5sum: 93add95e814813e450e44c8169e92025
-SHA1: df51e2f0c8ed3e0cdebb88f512666ec6c5df431a
-SHA256: 060b6bde71b98212fc4d4395b14db649cac22893227cbf0717cce32f73867186
-SHA512: e5f8269eab528548888e05189369609645704a56ede321eb37dbc163e19f271b4e6adc55476770e7e56e4600d58353783d73a2b17a59d718533a9827e6560bd8
-Description: Lock the device when placed face down
-Name: GetDown
-Author: uz.ra
-
 Package: twitter.nowesr1.photosplus.lans233
 Architecture: iphoneos-arm64
 Version: 0.0.1
@@ -1397,4 +1254,148 @@ Author: nowesr1 <nowe9r@hotmail.com>
 Name: PhotosPlus照片增强
 dev: nowesr1
 Icon: file:///var/jb/Library/PreferenceBundles/PhotosPlusPrefs.bundle/icon@2x.png
+
+Package: cn.llld.sjsp
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 其他插件备份
+Maintainer: 来了老弟
+Depends: mobilesubstrate
+Filename: debs/双击锁屏-rootless_1.0_iphoneos-arm64.deb
+Size: 8504
+MD5sum: a6e020d2131e5fcc922117bc006c08f3
+SHA1: e1576e6e56ceda5dea8f89008c4f0f3a4b21f965
+SHA256: a4ec85b6a57fc53dfc299f662033952d47a7c877605a8e2914467f3ec2ce2a7d
+SHA512: 0a2f7b7676958999f9d712d5d15c6bf08febf32739a99e3f754f14b545649442b68fb081266b2622a62e7d7e6029c8b36ae0acaa82daf1767e5b5c8081887c91
+Description: Double-click the home screen to lock the device双击锁屏-rootless
+Name: 双击锁屏-rootless
+Author: 来了老弟
+
+Package: com.82flex.noredirect
+Architecture: iphoneos-arm64
+Version: 2.10
+Section: 其他插件备份
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 580
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Filename: debs/禁字决_2.10_iphoneos-arm64.deb
+Size: 55680
+MD5sum: ff0ce818a16d90a5aeb205bc1acc5c10
+SHA1: fcbd240604a34a538be98a74cd40914bf537d3b5
+SHA256: 6bac1882a282796c3adcb6fad03ea4b8c0d551f6cbc6d59222bcfb2ecbf904ea
+SHA512: 3ab7eaa2de93174bf52474b1ca8733700ecdcbb14e1b9fa8d9d127be52cb6a8de85645579e041d72b60e59fdbc3fa4aa5c4ddc5817e1c8567760bcc9814f6e31
+Description: 停止指定的应用程序重定向到App Store、Safari或其他应用程序。应用跳转行为监管
+Name: 禁字决
+Author: Lessica <82flex@gmail.com>
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/jzj.png
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/jzj.json
+
+Package: com.squidforce.disablepastealert16
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 其他插件备份
+Maintainer: SquidForce
+Installed-Size: 168
+Filename: debs/禁用iOS16_粘贴警告弹窗和粘贴提醒_-_DisablePasteAlert16_1.0_iphoneos-arm64.deb
+Size: 4060
+MD5sum: c78c62363524db0f05f54c1849c2ee69
+SHA1: 614c13a66ca0f0ae4d571e5b3259edb4c447190a
+SHA256: 2819f681724492bce6b66b76da8244a3eb2e477900bfddcebbe3071a5c2a8cf4
+SHA512: 40ee1006a27804a9b9d8708aa2a37c438f824f27d4cb2a322a20d950d55bf4b22cd32877d5a4c804e5628477a55cefa99497dc1938ce6f0bd2fe4a6798e77e0b
+Description: 1. 禁用iOS16+粘贴警告弹窗，并自动允许
+ 2. 禁用粘贴提醒
+ * 如只需要禁用警告弹窗，可以降级安装版本0.0.1
+Name: 禁用iOS16+粘贴警告弹窗和粘贴提醒 - DisablePasteAlert16
+Author: SquidForce
+
+Package: byg.iosios.net.removewidgetbg
+Architecture: iphoneos-arm64
+Version: 1.7
+Section: 其他插件备份
+Maintainer: 搬运工
+Installed-Size: 436
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist
+Filename: debs/移除小组件背景-Rootless_1.7_iphoneos-arm64.deb
+Size: 29904
+MD5sum: bea0bd267ef1733a56972f10b96ae82e
+SHA1: 65b2d9dfe8bbe1ab78a070960b7de7ef15b932db
+SHA256: 20bd31df38ff69e9648c8b2ae72ca39e7c1599bd8a1617e40f047610a6a63d81
+SHA512: 97d00edaf5621f067eb16ebe98708fffd4f85af30c4a9f2530a6caa087f060fa553142724a848a4c22c05e2c0854dc2c539a37e4b4d56900e7bbfb77e5e4275b
+Description: 已适配系统自带小组件和 Top Widgets⁺ 小组件，移除小组件背景，让桌面更干净。一款很不错的小插件，喜欢折腾的用户可以下载试试！
+Name: 移除小组件背景-Rootless
+Author: Lessica
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: byg.iosios.net.autofaceunlock-rootless
+Architecture: iphoneos-arm64
+Version: 1.1-7
+Section: 其他插件备份
+Maintainer: 搬运工
+Installed-Size: 452
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/自动面容解锁-Rootless_1.1-7_iphoneos-arm64.deb
+Size: 63604
+MD5sum: bc6893fe89444dcb29e75a03baf37500
+SHA1: 3421eef884fd5a20a72fc4fd92ddb01301a7a9f3
+SHA256: d1a3155cbcbdba4c423b13b00265c2b643da599c92d96f2bb3566e09f026c786
+SHA512: defe6bb51b6eff82ff28c2b7f0e7a1bcd74d21eb60902f3b3c14ec8812b076aad98f02da2c9e51c1d6a1e20b0380c6767f6f0ff5e1583c7ce2a01be489334424
+Description: 面容识别成功自动解锁无需滑动，原生函数更为节电，可设置锁屏收到通知时不自动解锁，锁屏正在播放音乐时不自动解锁，锁屏手电筒打开时不自动解锁，面容识别失败后自动重试，面容延时解锁，请勿和其他类似插件一同食用
+Name: 自动面容解锁-Rootless
+Author: Netskao
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: byg.iosios.net.raincall
+Architecture: iphoneos-arm64
+Version: 2.6-2-14
+Section: 其他插件备份
+Maintainer: 搬运工
+Installed-Size: 2224
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/通话录音_2.6-2-14_iphoneos-arm64.deb
+Size: 328336
+MD5sum: d402145eaec7e09fa354368c555d90d2
+SHA1: 444fd952a4654f24aad8a0e958a8eacd0b0bb1d9
+SHA256: 3e48342564c49473bc4fe43ca120e424fb27dec2f134ce52ed291316cfd983bd
+SHA512: 685f089d49c9a2a4edbd59e0f1abb9bbb8178044ab304d79095796c44ce6c61b800fec05e270c753ecc3f6745901626084036504e16830362d388d4b1e266e1b
+Description: Rain开发的通话录音插件 - 支持蜂窝通话和 VoIP 通话录音，通过ATAudioTap 实现通话录音，支持微信/QQ/钉钉/Telegram/Line/FaceTime VoIP 通话录音，支持自动录音、混音合并、AI 分析、通话字幕、关键词高亮、双语字幕、日历集成、自动分类、质量监控、通话后复盘、通话时光机。还能自行添加想要录音的APP，真是一款免费又好用的插件，感谢作者无私开发，兄弟们冲冲冲！搬运工源，永久免费，持续更新！
+Name: 通话录音
+Author: Rain
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: com.hw.oknzpro
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: 其他插件备份
+Maintainer: 🄷🅆
+Installed-Size: 3548
+Depends: mobilesubstrate
+Filename: debs/🄷🅆_OK闹钟_0.0.1_iphoneos-arm64.deb
+Size: 474784
+MD5sum: c921055b920d3aefb876ac6d4fc1f209
+SHA1: d1ff3ce30c3954d4bd3114b8547468cddb166b88
+SHA256: 1ab8bf19cddb89b59ba073ff130b5333faaabbc8d8dbc2a733707449532745be
+SHA512: dc1205423a582e21da778b998ab2a57e4979a86ffb46f19a5ec079647426bac6dcd5f95d6b5d6da3c7c2f9f56fa51f555ae59441a203c84398a52263cbcdc456
+Description: 解锁VIP TG：@HelloWorld_1024
+Name: 🄷🅆  OK闹钟
+Author: 🄷🅆
+
+Package: com.hw.aptv
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: 其他插件备份
+Maintainer: 🅷🆆
+Installed-Size: 3932
+Depends: mobilesubstrate
+Filename: debs/🅷🆆_APTV_0.0.1_iphoneos-arm64.deb
+Size: 523092
+MD5sum: 42408ab65822e16542dc1955cef8b1b9
+SHA1: 471b1840374d075729e39cb2eb0693af4c672b7f
+SHA256: 62f7c67ed0c3b3ac10fe0785820a74ed5892cf32ef31d2dec679f5631df841b2
+SHA512: 11ffaf03a2a4b7100aef3202cf110b30d94aeab8ed2ec94286ead32139b2104550090193dc9ededf7d743018710baad5cf1a0849fef86842c85b5b2717c96dd9
+Description: 解锁永久SVIP - TG：@HelloWorld_1024
+Name: 🅷🆆 APTV
+Author: 🅷🆆
 

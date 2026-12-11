@@ -8,20 +8,9 @@ Components: main
 Description: 爱8源
 Support: https://jumping8.github.io/
 Icon: https://jumping8.github.io/CydiaIcon.png
-Date: Fri, 11 Dec 2026 18:53:09 +0800
-
 MD5Sum:
- 954e04f4392073a497eaf12dd821bf20 68310 Packages
- 2ddf4ecd7335dd9d4cfd9938dbbd2f28 27135 Packages.gz
-SHA1:
- 5cea1e83f5036f1bce330aa3b48283d4d8822bf3 68310 Packages
- ef9cc082f733625a5db0d921e7236533893ea6cc 27135 Packages.gz
+ 22d310d02da3000f1c1e6d07564739b6  68459 Packages
+ 4962fd877fe9b6e6affaac8335fdf329  27536 Packages.gz
 SHA256:
- 7b32337d51d3a931b07b4a391a1c77f1e4ccda01b2309a35b94b3b87b97acd28 68310 Packages
- a18977785ec4fc434e35c959f6cb6ba576c77f6847c99b369eda0ebe2a649e12 27135 Packages.gz
-MD5Sum:
- 7d75c2974b162594af5300d662f46a51 23113 Packages.bz2
-SHA1:
- 230080b7ec4a96a96ff4bde1cf7edfd6f63642c1 23113 Packages.bz2
-SHA256:
- 4cba6a1698db078693b0b940aa8dcb6734a2b7675ba1322a575b9fc0c9eea7e4 23113 Packages.bz2
+ 7a70ea91fa6b191afbf413a94f56753c95b05b66e4d45e55416c651779cb6ada  68459 Packages
+ b99ec57fa2ca80299f22ff53273fd9402b80d34c7328ec704c8f273b1437c216  27536 Packages.gz
