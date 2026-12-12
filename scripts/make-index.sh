@@ -20,17 +20,25 @@ fi
 if command -v python3 >/dev/null 2>&1; then
   python3 scripts/apply-sections.py || echo "(分类应用跳过)"
 fi
-# gzip 必须紧跟 Packages 生成之后，且要确保产物是最新的
-rm -f Packages.gz
+# 先清掉所有旧的压缩索引：任何“存在但没写进 Release 哈希”的索引文件
+# 都会被 Sileo 优先选中，校验失败后整个源变空（分类刷不出来）。
+rm -f Packages.gz Packages.bz2 Packages.xz Packages.lzma Packages.zst
+# gzip / bzip2 必须紧跟 Packages 生成之后，且要确保产物是最新的
 gzip -9 -c Packages > Packages.gz
+if command -v bzip2 >/dev/null 2>&1; then
+  bzip2 -9 -c Packages > Packages.bz2
+fi
+INDEX_FILES="Packages Packages.gz"
+if [ -f Packages.bz2 ]; then INDEX_FILES="$INDEX_FILES Packages.bz2"; fi
 gen_hashes(){ local alg="$1"; shift; local f; for f in "$@"; do [ -f "$f" ] || continue;
   local size; size=$(wc -c < "$f" | tr -d ' '); local h;
   case "$alg" in md5) h=$(md5sum "$f"|awk '{print $1}');; sha256) h=$(sha256sum "$f"|awk '{print $1}');; esac
   printf ' %s  %s %s\n' "$h" "$size" "$f"; done; }
 { echo "Origin: 爱8源"; echo "Label: 爱8源"; echo "Suite: stable"; echo "Version: 1.0";
+  echo "Date: $(LC_ALL=C date -u '+%a, %d %b %Y %H:%M:%S UTC')";
   echo "Codename: ios"; echo "Architectures: iphoneos-arm64 iphoneos-arm64e"; echo "Components: main";
   echo "Description: 爱8源"; echo "Support: $REPO_URL";
   # Icon 必须写绝对地址：Sileo/Zebra 只认 Release 里的 Icon 行，不会自己去找 CydiaIcon.png
   echo "Icon: ${REPO_URL%/}/CydiaIcon.png";
-  echo "MD5Sum:"; gen_hashes md5 Packages Packages.gz; echo "SHA256:"; gen_hashes sha256 Packages Packages.gz; } > Release
+  echo "MD5Sum:"; gen_hashes md5 $INDEX_FILES; echo "SHA256:"; gen_hashes sha256 $INDEX_FILES; } > Release
 echo "索引完成: $(grep -c '^Package:' Packages) 个包"
