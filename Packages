@@ -294,6 +294,24 @@ Name: Hammer It
 Author: lclrc(SquidForce)
 Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 
+Package: com.hoangdus.konban
+Architecture: iphoneos-arm64
+Version: 1.1.5
+Section: 其他插件备份
+Maintainer: HoangDus
+Installed-Size: 580
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 15.0), com.opa334.altlist, preferenceloader
+Conflicts: me.nepeta.konban, com.nicho1asdev.konban
+Filename: debs/KonbanXV_1.1.5_jumping_iphoneos-arm64.deb
+Size: 71672
+MD5sum: f8cfbfca7c8988e49ca0264da46f64a0
+SHA1: 64ce1233157bbfe4d2e4dd0275fafd5b4507e5c0
+SHA256: 44fb167b32b71124899946ea838ae48b68b698146ccbdd0caaa12921638b7b94
+SHA512: 345d4d26180f33cf449dc803727da32f1e60264146c5e62e6f9bc79c3c905d7f99b91e131feeab4b1d56377c8dff912fade3dd57d543c9de5019697545f69cc2
+Description: KonbanXV app in Today view; cold-start transparency and app-switcher recovery for iOS 15 and later.
+Name: KonbanXV
+Author: HoangDus, nicho1asdev, Nepeta, jumping
+
 Package: com.aa22qq.lockeventringer
 Architecture: iphoneos-arm64
 Version: 15.0.0
