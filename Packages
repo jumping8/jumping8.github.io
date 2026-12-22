@@ -692,6 +692,22 @@ Description: App内调用输入法的“语音转文字”功能时，免去跳�
 Name: WTVRBGLauncher(rootless)
 Author: Lessica
 
+Package: com.minis.xiaoai-voice-link
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Priority: optional
+Section: 本源自创
+Maintainer: jumping
+Depends: firmware (>= 15.0)
+Filename: debs/XiaoAiVoiceLink_1.0.0_iphoneos-arm64.deb
+Size: 20780
+MD5sum: 431d8b9f5d3db60f7ef729a277061592
+SHA1: a7e502afdc791c6f31065f9f08e3d23cd3fb4a7a
+SHA256: 49bb6de000e3a73924e8fe0642180baac0bfba7301931b12a0fe8434d8711a0b
+SHA512: 893f293a0ca40f9a12e34fa12284ac6fc41e586311368482282923a62638e801e91e909068b152da761a58c84d9a82133f901306f1f1f0dc1627e9fe20cd869c
+Description: Desktop launcher for XiaoAi voice chat. Deep link: xiaoailite://record?from=WidgetExtension
+Name: xiaoai-voice-link
+
 Package: cn.llld.snapshottool
 Architecture: iphoneos-arm64e
 Version: 4.2-2+debug
