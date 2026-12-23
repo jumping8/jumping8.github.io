@@ -297,7 +297,7 @@ Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.
 Package: com.hoangdus.konban
 Architecture: iphoneos-arm64
 Version: 1.1.5
-Section: 其他插件备份
+Section: 本源自创
 Maintainer: HoangDus
 Installed-Size: 580
 Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 15.0), com.opa334.altlist, preferenceloader
