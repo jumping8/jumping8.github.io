@@ -309,6 +309,7 @@ SHA1: 64ce1233157bbfe4d2e4dd0275fafd5b4507e5c0
 SHA256: 44fb167b32b71124899946ea838ae48b68b698146ccbdd0caaa12921638b7b94
 SHA512: 345d4d26180f33cf449dc803727da32f1e60264146c5e62e6f9bc79c3c905d7f99b91e131feeab4b1d56377c8dff912fade3dd57d543c9de5019697545f69cc2
 Description: KonbanXV app in Today view; cold-start transparency and app-switcher recovery for iOS 15 and later.
+ 付费pro版联系qq：2029813773
 Name: KonbanXV
 Author: HoangDus, nicho1asdev, Nepeta, jumping
 
@@ -888,6 +889,7 @@ SHA256: c0321eeb39ea8976df981cd81306507454bb962333ebf7837c538493e95cb206
 SHA512: eb9477e8341608d5cb25c0ce60215078999b924f7d2d5a94ca96b58aee385dc52643fc339903373426888bf599be389ca6199ed29be9ba09e73758c0fdd2e143
 Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+ 付费pro版联系qq：2029813773
 Name: AppLock
 
 Package: com.jumping.applock
@@ -904,6 +906,7 @@ SHA256: ac6d13006f8688129174b6d9064f20da122e430469276fe3010adda75bd5afaa
 SHA512: 401a1e0fa5ba1990c6964add279ac513ffddc9fc3031f70ae1abff7b1071563c378204c6d752d3b31edbfa57a57133488b5c20bf680ab406813ed1f13a69f83b
 Description: 轻量级应用锁插件！
  打开受保护 App 时自动面容验证，失败可用计算器密码兜底。极简体积，零后台耗电。
+ 付费pro版联系qq：2029813773
 Name: AppLock
 
 Package: com.jumping.thermaldetect
@@ -919,6 +922,7 @@ SHA1: 94a65045d0d08c21c0e47c6c2f095f8385b3aad8
 SHA256: 65841230b9f671ee916c1f7aee8dce68559468fa098eb94af1fcbe36304f3f81
 SHA512: 29874268c921d95d77d301a3600c6043980c000138081176ccfa5682db36868e972b0f12ef59aa8d2365a926fe10cb8f9bb5d027215100ddbf0453e592a11e27
 Description: 定位哪个插件耗电发热排行榜，仅16.2系统真机，其他系统要安装自行负责。
+ 付费pro版联系qq：2029813773
 Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon.png
@@ -937,6 +941,7 @@ SHA1: c7d52040647a12bb9b0ae5ab946459b63c839e95
 SHA256: 54ffe16df0e576210fa84531278071ee8ece3a4c90db660da98207f987ff58d4
 SHA512: cb87a951cbdb9fd82170c709fa6ad2caa8fab65732b96b4a3ef7f429b5a61e441d94f57cc5e186540aa41f90bfbe42098cc144a6181e5128e0e3342d50709255
 Description: 定位哪个插件耗电发热排行榜，仅16.2系统真机，其他系统要安装自行负责。（roothide 隐根版：dpkg 自动装入随机 jbroot，适用 RootHide / Dopamine roothide 等，仅 A12+ arm64e）
+ 付费pro版联系qq：2029813773
 Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
@@ -954,6 +959,7 @@ SHA1: d1bb97152a20e4ad25083fa0882eaa4f12673a7d
 SHA256: d37f98e44a6fa28bc7f6ec84675f124d5c16971e784b097bbdb642469a98969f
 SHA512: 780a2a713076cf8599f146ef64c81298ea60c9a349e7736024a604bec5b0261ab835cb7cfec8513ba3fe27c87ea8c62b75d0e16d3c429f24d301cd34672c8422
 Description: 定位导致设备过热/耗电的进程/插件/App（thermalState + 每进程 CPU + 插件 Filter 匹配）（无根/rootless 版：安装到 /var/jb，适用 Dopamine 等无根越狱；roothide 环境请装隐根版）
+ 付费pro版联系qq：2029813773
 Name: 耗电发热排行榜
 Author: jumping8
 Icon: file:///var/jb/Library/PreferenceBundles/com.jumping.thermaldetect.bundle/Icon-sileo.png
@@ -1159,6 +1165,7 @@ Description: 来电界面增加「接听并免提」按钮，保留原生接听/
  安全设计：主线程操作、重入保护、异常熔断、崩溃自恢复、DISABLE 逃生门。
  设置：/var/mobile/Documents/AnswerSpeaker/config.txt
  日志：/var/mobile/Library/Logs/AnswerSpeaker.log
+ 付费pro版联系qq：2029813773
 Name: 接听免提 AnswerSpeaker
 Author: jumping8
 
