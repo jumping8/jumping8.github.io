@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """按作者把 Packages 里的包归入两个分类。
 
-规则：Author / Maintainer 去掉邮箱后为 jumping 或 jumping8（不区分大小写）
-的包归入「本源自创」，其余归入「其他插件备份」。
+规则：Author / Maintainer 中任意一个作者名去掉邮箱后为 jumping 或 jumping8
+（不区分大小写）的包归入「本源自创」，其余归入「其他插件备份」。
 分类写入 Packages 的 Section 字段，sections.json 负责在客户端展示这两个分类。
 """
 
@@ -13,13 +13,12 @@ BACKUP_SECTION = "其他插件备份"
 OWNERS = {"jumping", "jumping8"}
 
 
-def normalize_person(value):
-    """取第一个作者名，去掉 <email>，统一大小写。"""
+def normalize_people(value):
+    """逐个取出作者名，去掉 <email>，统一小写。"""
     if not value:
-        return ""
-    name = value.split(",", 1)[0]
-    name = re.sub(r"<[^>]*>", "", name).strip().lower()
-    return name
+        return []
+    names = re.sub(r"<[^>]*>", "", value).split(",")
+    return [name.strip().lower() for name in names if name.strip()]
 
 
 def is_original(block):
@@ -31,8 +30,9 @@ def is_original(block):
         if sep and key not in fields:
             fields[key] = value.strip()
     return any(
-        normalize_person(fields.get(key)) in OWNERS
+        name in OWNERS
         for key in ("Author", "Maintainer")
+        for name in normalize_people(fields.get(key))
     )
 
 
