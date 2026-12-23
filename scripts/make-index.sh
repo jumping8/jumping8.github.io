@@ -20,6 +20,10 @@ fi
 if command -v python3 >/dev/null 2>&1; then
   python3 scripts/apply-sections.py || echo "(分类应用跳过)"
 fi
+# 本源自创插件追加付费 Pro 联系信息（排除微信、xiaoai）
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/apply-pro-contact.py || echo "(联系信息应用跳过)"
+fi
 # 先清掉所有旧的压缩索引：任何“存在但没写进 Release 哈希”的索引文件
 # 都会被 Sileo 优先选中，校验失败后整个源变空（分类刷不出来）。
 rm -f Packages.gz Packages.bz2 Packages.xz Packages.lzma Packages.zst
