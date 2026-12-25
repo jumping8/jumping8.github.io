@@ -380,6 +380,23 @@ Description: iOS 14-17 进程内存与优先级调整
 Name: MemoryControlX
 Author: iosdump
 
+Package: com.jumping.nibodyrowfix
+Architecture: iphoneos-arm64
+Version: 1.2.4
+Section: 本源自创
+Maintainer: jumping
+Depends: firmware (>= 16.0), preferenceloader
+Filename: debs/NativeIsland_Upgrade_1.2.4_iphoneos-arm64.deb
+Size: 174678
+MD5sum: aa7729ddfc0d17baec12e3a6a7170a12
+SHA1: 82e6bd85311b3009fab3c3b239d2ecb9a7d04f29
+SHA256: 4930b5ac131cfb53d25705558ca242f1b693be380bc6d796365ed53e4ce208ba
+SHA512: 491a73a368c8ffdc4ca3968409ee2fc3ba651f313980071fa0fed1e9be7d07f7ed6da78ba6d1da5eeebafcfdd037f73b161f5c7b44e7b30eede3e489482d8122
+Description: 原生岛独立增强补丁，需保留 NativeIsland 1.0.14 clock v8。自定义时钟颜色、字号与粗细，支持正文滚动、通知布局修复和 3～30 秒显示时长。
+ 付费pro版联系qq：2029813773
+Name: 原生岛升级版
+Author: jumping
+
 Package: com.brend0n.nopassafterrespringsafe
 Architecture: iphoneos-arm64
 Version: 0.0.3
