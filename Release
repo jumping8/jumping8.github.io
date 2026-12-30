@@ -2,7 +2,7 @@ Origin: 爱8源
 Label: 爱8源
 Suite: stable
 Version: 1.0
-Date: Tue, 29 Dec 2026 14:57:25 UTC
+Date: Wed, 30 Dec 2026 02:45:59 UTC
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
@@ -10,10 +10,10 @@ Description: 爱8源
 Support: https://jumping8.github.io/
 Icon: https://jumping8.github.io/CydiaIcon.png
 MD5Sum:
- 60eba620e7aa3c2d3d5efdf4ae7bac7b  70355 Packages
- fc1d4a9cb68049d5a69620253bb5d55f  28381 Packages.gz
- 6b9d03e1b166e0c16cddd8ea8627d9f5  23822 Packages.bz2
+ e40ac800b9899995ac0763161aca36a2  69589 Packages
+ 67a51347eeba33266af6684b1b14826c  27929 Packages.gz
+ 22df149bdc19be4fef493eb01c6847e1  23583 Packages.bz2
 SHA256:
- cbb5fd31c28f92d7c95327df02ffb250fa9a5278ffdd762dfd72f8605a75a0c2  70355 Packages
- e954b8de5de2104be76398f12b95a8af753221ff446494b3bd731ec223e97e1d  28381 Packages.gz
- b9dd8e1f44c4e85d48daacb3ac1813d3edbf3aad38a33fd7e6c329f5f9094081  23822 Packages.bz2
+ e2e16d940a830a6535c3182be7431589f415b24775a9383142087cf0cf2b289a  69589 Packages
+ f859124c66f90f771229bd657608c8bbf4fd6eb2275a82a0c0bba29ef32b89f1  27929 Packages.gz
+ 34e15600f585a61d7da26d22df2c983bdfe35ebc69d72e7cdcd4e0534b456154  23583 Packages.bz2
